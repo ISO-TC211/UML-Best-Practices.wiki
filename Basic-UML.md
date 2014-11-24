@@ -5,6 +5,8 @@
 
 * [Types of models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Types-of-models)
 
-     * [Some UML Issues to discuss](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/UML%20issues.pdf)
 * Introduction to the harmonized model - [Loading the harmonized model](http://www.isotc211.org/hmmg/EArchitect/LoadingTheHarmonizedModel.doc)
+
 * Basic Enterprise Architect usage
+
+* [Some UML Issues to discuss](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/UML%20issues.pdf)
