@@ -1,4 +1,4 @@
-Welcome to the UML-Best-Practices wiki!
+Welcome to the IS/TC211 Best practices for UML Wiki!
 
 [Basic UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Basic-UML)
 
