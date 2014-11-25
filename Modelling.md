@@ -1,4 +1,4 @@
-[Types of models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Types-of-models)
+[Abstraction levels](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Abstraction-levels)
 
 Class and attribute names and (not) prefixes
 
