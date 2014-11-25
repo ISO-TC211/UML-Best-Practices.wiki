@@ -1,4 +1,4 @@
-* Short introducion to UML - something like chapter 5.4 in ISO19136-GML
+* Short introduction to UML - something like chapter 5.4 in ISO19136-GML
      * [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.doc)
 
      * [OGC Domain modelling cookbook](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/11-107_OWS-8_Domain_Modelling_Cookbook.doc)
