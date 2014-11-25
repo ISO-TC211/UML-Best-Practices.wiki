@@ -10,4 +10,4 @@
 
 ## [Implemetation issues](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Implementation-issues)
 
-## Conceptual models vs application schemas vs implementation models
+## Abstraction levels
