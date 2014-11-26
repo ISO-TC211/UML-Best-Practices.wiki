@@ -3,7 +3,7 @@
 
      * [OGC Domain modelling cookbook](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/11-107_OWS-8_Domain_Modelling_Cookbook.doc)
 
-* [Types of models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Types-of-models)
+* [Abstraction levels](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Abstraction-levels)
 
 * Introduction to the harmonized model - [Loading the harmonized model](http://www.isotc211.org/hmmg/EArchitect/LoadingTheHarmonizedModel.doc)
 
