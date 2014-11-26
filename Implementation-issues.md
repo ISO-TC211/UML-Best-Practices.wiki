@@ -1,4 +1,4 @@
-The iterative approach to standardization and implementation
+The iterative approach to standardization and implementation - ref resolution at the 39th plenary
 
 Namespaces
 
