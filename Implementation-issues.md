@@ -1,8 +1,8 @@
-The iterative approach to standardization and implementation - ref resolution at the 39th plenary
+### The iterative approach to standardization and implementation - ref suggested resolution at the 39th plenary
 
-Namespaces
+### Namespaces
 
-Dependencies
+### Dependencies
 
-Implementing and maintaining code lists
+### Implementing and maintaining code lists
 
