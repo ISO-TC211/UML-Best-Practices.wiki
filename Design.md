@@ -1,4 +1,4 @@
-## Illustrating classes from other standards
+## [Illustrating classes from other standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Illustrating-classes-from-other-standards)
 
 ## Tidy diagrams 
 * How and when to view and hide attributes, operations and constraints
