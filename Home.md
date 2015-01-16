@@ -2,9 +2,9 @@
 
 ## [Basic UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Basic-UML)
 
-## [Best practices for modelling](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Modelling)
+## [Best practices for modelling](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-modelling)
 
-## [Best practices for design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Design)
+## [Best practices for design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-design)
 
 ## [Relevant rules from standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Rules)
 
