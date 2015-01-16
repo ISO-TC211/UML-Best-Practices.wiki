@@ -14,4 +14,5 @@ In the diagram bellow, from ISO19157, the purpose is to illustrate the data qual
 
 You may have some overview diagrams with many elements. These diagrams should only show the elements and associations, not attributes and role names.
 
-To view and hide attributes and constraints for one element in Enterprise Architect: Select _Element - Feature and Compartment Visibility_.
+* To view and hide attributes and constraints for one element in Enterprise Architect: Select _Element - Feature and Compartment Visibility_.
+* To view and hide attributes and constraints for all elements in a diagram: Select _Diagram - Properties - Element_.
