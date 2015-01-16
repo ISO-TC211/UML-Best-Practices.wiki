@@ -6,7 +6,7 @@ The purpose of this wiki is to collect and present best practices for modelling 
 
 * [Best practices for modelling](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-modelling)
 
-* [Best practices for design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-design)
+* [Best practices for diagram design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
 
 * [Relevant rules from standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Rules)
 
