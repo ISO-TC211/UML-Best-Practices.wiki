@@ -1,3 +1,6 @@
+[Up one level](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
+
+***
 Most standards include some classes, codelist etc from other standards. For better human understanding, it should be illustrated in the diagrams where such elements come from. 
 
 A simple and informative way of illustrating this is adding a boundary around the element in the diagram, and adding a text with the name and version of the standard (the year it was published). 
