@@ -11,3 +11,5 @@
 ## [Implemetation issues](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Implementation-issues)
 
 ## [Abstraction levels](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Abstraction-levels)
+
+## [Reference material](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Reference-material)
