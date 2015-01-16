@@ -6,10 +6,10 @@ Some useful material:
 
 * Introduction to the harmonized model - [Loading the harmonized model](http://www.isotc211.org/hmmg/EArchitect/LoadingTheHarmonizedModel.doc)
 
-ISO/DIS 19160-1 Addressing Conceptual Model, Annex B, Guidelines for developing a profile
-ISO/DIS 19160-1 Addressing Conceptual Model, Annex C, Sample profiles
-Address: Conceptual Model (Profile) for New Zealand, Annex I, Turning Concept Models into Implementation Models
-Address: Conceptual Model (Profile) for New Zealand, Annexes B and C, illustrate a method for realising the <Any> data type.
+* ISO/DIS 19160-1 Addressing Conceptual Model, Annex B, Guidelines for developing a profile
+* ISO/DIS 19160-1 Addressing Conceptual Model, Annex C, Sample profiles
+* Address: Conceptual Model (Profile) for New Zealand, Annex I, Turning Concept Models into Implementation Models
+* Address: Conceptual Model (Profile) for New Zealand, Annexes B and C, illustrate a method for realising the <Any> data type.
 
 
 * [Some UML Issues to discuss](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/UML%20issues.pdf)
