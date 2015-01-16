@@ -1,4 +1,4 @@
-[Abstraction levels](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Abstraction-levels)
+[Level of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
 
 Class and attribute names and (not) prefixes
 
