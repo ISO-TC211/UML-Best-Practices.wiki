@@ -1,5 +1,6 @@
 **This page contains best practices for creating clean and consistent diagrams that are easier to understand for humans.**
 
+* General diagram properties: ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 14-17
 * [Illustrate classes from other standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Illustrate-classes-from-other-standards)
 
 ## Tidy diagrams 
