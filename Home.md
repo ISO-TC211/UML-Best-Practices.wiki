@@ -1,15 +1,15 @@
 # The ISO/TC211 Wiki on best practices for modelling geographic information in UML
 
-## [Basic UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Basic-UML)
+* [Basic UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Basic-UML)
 
-## [Best practices for modelling](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-modelling)
+* [Best practices for modelling](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-modelling)
 
-## [Best practices for design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-design)
+* [Best practices for design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-design)
 
-## [Relevant rules from standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Rules)
+* [Relevant rules from standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Rules)
 
-## [Implemetation issues](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Implementation-issues)
+* [Implemetation issues](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Implementation-issues)
 
-## [Abstraction levels](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Abstraction-levels)
+* [Abstraction levels](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Abstraction-levels)
 
-## [Reference material](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Reference-material)
+* [Reference material](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Reference-material)
