@@ -4,7 +4,7 @@ Class and attribute names and (not) prefixes
 
 Abstract classes
 
-Definitions in models 
+**Definitions in models** 
 * ref INSPIRE tutorial page 8
 * ref ISO19103 req 2, req 12, req 19, req 20, rec 2.
 * ref ISO19109 /req/uml/documentation
