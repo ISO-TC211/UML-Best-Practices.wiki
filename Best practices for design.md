@@ -1,6 +1,6 @@
 **This page contains best practices for creating clean and consistent diagrams that are easier to understand for humans.**
 
-## [Illustrate classes from other standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Illustrate-classes-from-other-standards)
+* [Illustrate classes from other standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Illustrate-classes-from-other-standards)
 
 ## Tidy diagrams 
 * How and when to view and hide attributes, operations and constraints
