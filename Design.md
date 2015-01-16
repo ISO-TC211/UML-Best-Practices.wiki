@@ -1,4 +1,4 @@
-This page contains best practices for creating readable diagrams.
+**This page contains best practices for creating clean, consistent and beatiuful diagrams that are easier to understand for humans.**
 
 ## [Illustrating classes from other standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Illustrating-classes-from-other-standards)
 
