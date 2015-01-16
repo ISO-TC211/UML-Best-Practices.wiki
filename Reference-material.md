@@ -4,7 +4,7 @@ Some useful material:
 
 * [OGC Domain modelling cookbook](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/11-107_OWS-8_Domain_Modelling_Cookbook.doc)
 
-* Introduction to the harmonized model - [Loading the harmonized model](http://www.isotc211.org/hmmg/EArchitect/LoadingTheHarmonizedModel.doc)
+* Introduction to the ISO/TC211 Harmonized model - [Loading the harmonized model](http://www.isotc211.org/hmmg/EArchitect/LoadingTheHarmonizedModel.doc)
 
 * ISO/DIS 19160-1 Addressing Conceptual Model, Annex B, Guidelines for developing a profile
 * ISO/DIS 19160-1 Addressing Conceptual Model, Annex C, Sample profiles
