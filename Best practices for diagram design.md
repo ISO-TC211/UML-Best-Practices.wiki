@@ -1,6 +1,5 @@
-**This page contains best practices for creating clean and consistent diagrams that are easier to understand for humans.**
-
-The diagram is a view of the model, and might not show all aspects. But it is an important illustration for human understanding of the model.
+**The diagram is a view of the model, and might not show all aspects. But it is an important illustration for human understanding of the model. This page contains best practices for creating clean and consistent diagrams that are easier to understand.**
+***
 
 * General diagram properties: ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 14-15
 * **TBD:** ISO/TC211 should have standard colours and fonts. Ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 16-17
