@@ -6,5 +6,5 @@ The figure bellow shows how this was done in ISO19157:2013 - Geographic informat
 
 ![Figure 6 from ISO19157:2013](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ISO19157_2013%20Figure%206%20Data%20quality%20measure%20reference.png)
 
-In enterprise Architect, the boundary functionality can be found in the toolbox:
+In Enterprise Architect, the boundary functionality can be found in the toolbox:
  ![Boundary button](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/BoundaryButton.png)
