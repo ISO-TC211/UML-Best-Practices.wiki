@@ -1,6 +1,6 @@
 **Welcome to the ISO/TC211 Wiki on best practices for modelling geographic information in UML**
 ***
-The purpose of this wiki is to collect and present best practices for modelling geographic information in UML, and to make the models understandeble for bith machines and humans.  
+The purpose of this wiki is to collect and present best practices for modelling geographic information in UML, and to make the models understandeble for both machines and humans.  
 
 * [Basic UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Basic-UML)
 
