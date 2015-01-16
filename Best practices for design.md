@@ -8,6 +8,7 @@
 * How and when to view and hide attributes, operations and constraints
 * How and when to view and hide namespaces in diagrams
 * [5 rules for better UML diagrams](http://bellekens.com/2012/02/21/uml-best-practice-5-rules-for-better-uml-diagrams/)
+*  Less is more 
 
 
 
