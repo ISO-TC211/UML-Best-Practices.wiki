@@ -9,9 +9,11 @@ Abstract classes
 * ref ISO19103 req 2, req 12, req 19, req 20, rec 2.
 * ref ISO19109 /req/uml/documentation
 
-Constraints
+**Constraints**
+* OCL: ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 10-11
 
-Stereotypes -  what they mean and how we use them
+**Stereotypes**
+* what they mean and how we use them
 
 Multiplicity 
 
@@ -24,4 +26,3 @@ Association navigability
 ## [Attribute or Association](http://bellekens.com/2011/08/10/uml-best-practice-attribute-or-association/)
 
 Connecting attributes to data types
-
