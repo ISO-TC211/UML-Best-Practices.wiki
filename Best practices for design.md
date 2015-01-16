@@ -7,8 +7,12 @@
 ## Tidy diagrams 
 * How and when to view and hide attributes, operations and constraints
 * How and when to view and hide namespaces in diagrams
-* [5 rules for better UML diagrams](http://bellekens.com/2012/02/21/uml-best-practice-5-rules-for-better-uml-diagrams/)
-  * Less is more 
+* [5 rules for better UML diagrams - blog post on beelkens.com](http://bellekens.com/2012/02/21/uml-best-practice-5-rules-for-better-uml-diagrams/). Rewritten for ISO/TC211
+  * Less is more
+  * No crossings
+  * Orthogonal lines
+  * Parents up
+  * Tidy up
 
 
 
