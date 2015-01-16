@@ -5,7 +5,7 @@ Class and attribute names and (not) prefixes
 Abstract classes
 
 **Definitions in models** 
-* ref INSPIRE tutorial page 8
+* ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 8
 * ref ISO19103 req 2, req 12, req 19, req 20, rec 2.
 * ref ISO19109 /req/uml/documentation
 
