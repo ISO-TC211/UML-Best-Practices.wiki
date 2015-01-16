@@ -12,6 +12,6 @@ The purpose of this wiki is to collect and present best practices for modelling 
 
 * [Implemetation issues](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Implementation-issues)
 
-* [Abstraction levels](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Abstraction-levels)
+* [Level of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
 
 * [Reference material](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Reference-material)
