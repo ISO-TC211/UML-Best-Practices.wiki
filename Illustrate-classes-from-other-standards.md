@@ -7,7 +7,7 @@ A simple and informative way of illustrating external elements is adding a bound
 
 The figure bellow shows how this was done in ISO19157:2013 - Geographic information — Data quality:
 
-![Figure 6 from ISO19157:2013](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ISO19157_2013%20Figure%206%20Data%20quality%20measure%20reference.png)
+![Figure 6 from ISO19157:2013](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Figure%206%20Data%20quality%20measure%20reference.png)
 
 In Enterprise Architect, the boundary functionality can be found in the toolbox, under the group _Common_.
 
