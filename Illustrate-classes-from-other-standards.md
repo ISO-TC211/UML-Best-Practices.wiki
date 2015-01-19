@@ -12,10 +12,10 @@ The figure bellow shows how this was done in ISO19157:2013 - Geographic informat
 In Enterprise Architect, the boundary functionality can be found in the toolbox, under the group _Common_.
 
 A downside is that the text will not be automatically changed if the name of the external standard changes. 
-another and more flexible sollution, is to show the complete namespace of external classes, like in the figure bellow. This is will also show which package the element belongs to, not just the standard. But the text may be long and confusing, with the complete package structure. 
+Another and more flexible sollution is to show the complete namespace of external classes, like in the figure bellow. This is will also show which package the element belongs to, not just the standard. But the text may be long and confusing, with the complete package structure. 
 
 ![Namespace example](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Figure%206%20Data%20quality%20measure%20reference%20with%20namespace.png)
 
-To show full namespaces: Select _Diagram _and _Diagram properties_. From the tab _Diagram_, select _Show Namespace_ and _Fully Qualified Namespace_.
+To show full namespaces: Select _Diagram_ and _Diagram properties_. From the tab _Diagram_, select _Show Namespace_ and _Fully Qualified Namespace_.
 
 Each one of these sollution may be applicable, but not in combination.
