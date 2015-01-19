@@ -1,4 +1,4 @@
-[Up one level](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
+[Back to diagram design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
 
 ***
 
