@@ -1,4 +1,4 @@
-[Up one level](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
+[Back to diagram design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
 
 ***
 Most standards include some classes, codelist etc from other standards. For better human understanding, it should be illustrated in the diagrams where such elements come from. 
