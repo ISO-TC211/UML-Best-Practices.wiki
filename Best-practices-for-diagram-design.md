@@ -10,11 +10,11 @@
 
 * [Illustrate classes from other standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Illustrate-classes-from-other-standards)
 
-* [No crossings](https://github.com/ISO-TC211/UML-Best-Practices/wiki/No-crossings)
+* [Avoid crossing lines](https://github.com/ISO-TC211/UML-Best-Practices/wiki/No-crossings)
 
-* [Parents up](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Parents-up)
+* [Parent element higher then the child element](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Parents-up)
 
-* [Clean-up](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Clean-up)
+* [General cleanup](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Clean-up)
 
 
 
