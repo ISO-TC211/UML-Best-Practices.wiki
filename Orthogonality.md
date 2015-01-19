@@ -15,4 +15,4 @@ Messy:
 Tidy:
 ![Orthogonality - tidy](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Figure%208%20Data%20quality%20result.png)
 
-Tools for alligning elements and setting heigth and with is accessible by selecting one or more elements and right-click. Line styles are set by selectinging a line, right-click and select _Line Style_. The line style in the example above is _Tree style - Vertical_.
+Tools for alligning elements and setting heigth and with is accessible by selecting one or more elements and right-click. Line styles are set by selectinging a line, right-click and select _Line Style_. The line style in the example above is _Tree style - Vertical_. This style can be used because all three result classes have the same relationship to DQ_Result: Generalization (subclasses). If one of them had an aggregate relationship, this one would have to be shown with a separate line. 
