@@ -11,8 +11,11 @@
 * [Illustrate classes from other standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Illustrate-classes-from-other-standards)
 
 * [No crossings](https://github.com/ISO-TC211/UML-Best-Practices/wiki/No-crossings)
+
 * [Parents up](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Parents-up)
+
 * [Clean-up](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Clean-up)
+
 
 
 
