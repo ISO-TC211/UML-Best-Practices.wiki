@@ -12,7 +12,7 @@
 
 * [Avoid crossing lines](https://github.com/ISO-TC211/UML-Best-Practices/wiki/No-crossings)
 
-* [Parent element higher then the child element](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Parents-up)
+* [Parent elements above child elements](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Parents-up)
 
 * [General cleanup](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Clean-up)
 
