@@ -6,9 +6,11 @@ This page is inspired by rule three in Geert Bellkeens' blog post [5 rules for b
 
 A tidy diagram is easier to understand then a messy one. Aligning the elements horizontally and vertically, and using right angled connector lines is a simple step to improve readability. 
 
-In the first figure bellow, the elements have been automaticaly arranged, with direct connector lines. While in the next one, the elements are arranged horisontally and vertically, evenly spaced, and the connector lines are orthogonal. Tha last diagram is much more tidy and easier to understand.
+In the first figure bellow, the elements have been automaticaly arranged, with direct connector lines. In the next one, the elements are arranged horisontally and vertically, evenly spaced and with harmonized sizes. And the connector lines are orthogonal. Tha last diagram is much more tidy and easier to understand.
 
 ![Orthogonality - messy](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Figure%208%20Data%20quality%20result%20messy.png)
+
+***
 
 ![Orthogonality - tidy](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Figure%208%20Data%20quality%20result.png)
 
