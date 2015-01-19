@@ -10,11 +10,9 @@
 
 * [Illustrate classes from other standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Illustrate-classes-from-other-standards)
 
-
-* [5 rules for better UML diagrams - blog post on beelkens.com](http://bellekens.com/2012/02/21/uml-best-practice-5-rules-for-better-uml-diagrams/). Rewritten for ISO/TC211
-  * No crossings
-  * Parents up
-  * Tidy up
+* [No crossings](https://github.com/ISO-TC211/UML-Best-Practices/wiki/No-crossings)
+* [Parents up](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Parents-up)
+* [Clean-up](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Clean-up)
 
 
 
