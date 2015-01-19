@@ -1,4 +1,4 @@
-[Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
+[Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki)
 ***
 **A diagram is a view of a part of a model, and might not show all aspects. But it is an important illustration for human understanding of the model. This page contains best practices for creating clean and consistent diagrams that are easier to understand.**
 ***
