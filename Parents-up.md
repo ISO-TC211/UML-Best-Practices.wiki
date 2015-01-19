@@ -15,7 +15,9 @@ In the first diagram bellow, subclasses are placed above their mothers. This mak
 Instead, the subclasses should be aligned bellow their mother, like in the figure bellow:
 ![Parents up](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Figure%2013%20Data%20quality%20evaluation%20method%20classification.png)
 
+the figure bellow illustrates an aggregation, with the "whole-side" on top. This is also a hierarchy since DQ_EvaluationMethod is a part of DQ_Element. 
 
+![Whole side up](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Figure%207%20Data%20quality%20evaluation%20method.png) 
 
 
 
