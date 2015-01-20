@@ -14,7 +14,7 @@
 
 * [Parent elements above child elements](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Parents-up)
 
-* [General cleanup](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Clean-up)
+* [Harmonize sizes](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Harmonize-sizes)
 
 
 
