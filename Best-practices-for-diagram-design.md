@@ -16,6 +16,8 @@
 
 * [Harmonize sizes](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Harmonize-sizes)
 
+* [Illustrating constraints](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Constraints)
+
 
 
 
