@@ -4,11 +4,32 @@
 
 ***
 
-A constraint is a "_condition or restriction expressed in natural language text or in a machine readable language for the purpose of declaring some of the semantics of an element_" (ref. ISO19103). Constraints are important as they add precision to the models, for instance by setting conditions under which an attribute is mandatory. Expressing constraints at the conceptual level is important for validation, management and maintenance of data. 
+A constraint is a "_condition or restriction expressed in natural language text or in a machine readable language for the purpose of declaring some of the semantics of an element_" (ref. ISO19103). Constraints are important as they add precision to the models, for instance by setting conditions under which an attribute is mandatory. Expressing constraints at the conceptual level is important for validation, management and maintenance of data.
 
-**Recomendation 14** in ISO19103 states that "_Constraints should be expressed using the Object Constraint Language (OCL) as defined in OCL 2.0. In addition, constraints should be expressed in natural language in the accompanying documentation of the model_". The OCL expression is important for implementation, while the natural language expresion is important for human understanding of the model. 
+ISO19109 has some examples of contraints:
+* A constraint may specify an acceptable combination of attribute values in one or more feature instances
+(that may belong to different types);
+* A constraint may restrict the cardinality of an association between feature instances;
+* A constraint may require that if the real-world phenomenon is of a certain size, the feature instance be
+represented by a certain subtype of GM_Object;
+* The behaviour of a feature, as defined in a feature operation, may be restricted by a constraint. 
+
+**Recomendation 14** in ISO19103 states that "_Constraints should be expressed using the Object Constraint Language (OCL) as defined in OCL 2.0. In addition, constraints should be expressed in natural language in the accompanying documentation of the model_". The OCL expression is important for implementation (but not mandatory), while the natural language expresion is important for human understanding of the model. 
 * Writing constraints in OCL is not very intuitive, so it is recomended to **write the natural language first**, and then add the OCL expression based on this.
-* The [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) has some hints on how to write OSC on page 10-11
-* The OCL specification can be found on this address: [OCL 2.2](http://omg.org/spec/OCL/2.2/PDF/)
+* The [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) has some hints on how to write OCL on page 10-11.
+* The OCL specification can be found on this address: [OCL 2.2](http://omg.org/spec/OCL/2.2/PDF/).
 
-In Enterprise Architect, constraints may be described in a note that is attached to the element, or in the class itself. But it is recomended 
+According to ISO19103, constraints may be described in a note that is attached to the element, or in the class itself. 
+* It is recomended to **describe the constraints on the class iself, to make sure the constraint always follows the class** in diagrams.
+
+In Enterprise Architect, constraints on a class is accessed from the class properties, under _Constraints_. 
+* To write an OCL expression: select _Type_ = _OCL_. The natural language expression can be added as the name
+* To write a pure natural language expression: select _Type_ = _Invariant_
+
+To show constraints in a diagram:
+* To show contraints for all elements in a diagram: Select _Diagram_ - _Properties_ - _Elements_ and check _Constraints_ on.
+* To show constraints for a single element: Select _Element_ - _Feature and Compartment Visibility_ and check _Constraints_ on.
+
+The figure bellow shows the difference between constaints on the class itself, and as a note.
+
+![Constraints](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Constraints.png)
