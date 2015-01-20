@@ -19,7 +19,11 @@ represented by a certain subtype of GM_Object;
 * The [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) has some hints on how to write OCL on page 10-11.
 * The OCL specification can be found on this address: [OCL 2.2](http://omg.org/spec/OCL/2.2/PDF/).
 
-According to ISO19103, constraints may be described in a note that is attached to the element, or in the class itself. 
+ISO19136 (GML) - annex E states that "_All OCL constraints are ignored. The assessment of the validity of the instance model with respect to these constraints is the task of the application processing the GML instances.
+NOTE: The Schematron language may be used to express OCL constraints as part of the XML Schema representing
+the GML application schema._". Which means that GML does not include the contraints, they have to be handled in Schematron.
+
+According to ISO19103, constraints may be described in a note that is attached to the element, or in the class itself, but: 
 * It is recomended to **describe the constraints on the class iself, to make sure the constraint always follows the class** in diagrams.
 
 In Enterprise Architect, constraints on a class is accessed from the class properties, under _Constraints_. 
@@ -34,8 +38,3 @@ The figure bellow shows the difference between constaints on the class itself, a
 
 ![Constraints](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Constraints.png)
 
-Constraints and implementation in GML:
-
-ISO19136 (GML) - annex E states that "_All OCL constraints are ignored. The assessment of the validity of the instance model with respect to these constraints is the task of the application processing the GML instances.
-NOTE: The Schematron language may be used to express OCL constraints as part of the XML Schema representing
-the GML application schema._".
