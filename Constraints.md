@@ -21,7 +21,7 @@ represented by a certain subtype of GM_Object;
 
 ISO19136 (GML) - annex E states that "_All OCL constraints are ignored. The assessment of the validity of the instance model with respect to these constraints is the task of the application processing the GML instances.
 NOTE: The Schematron language may be used to express OCL constraints as part of the XML Schema representing
-the GML application schema._". Which means that GML does not include the contraints, they have to be handled in Schematron.
+the GML application schema._". Which means that the GML application schemas does not include the contraints, they have to be handled in Schematron or in the applications used for processing data.
 
 According to ISO19103, constraints may be described in a note that is attached to the element, or in the class itself, but: 
 * It is recomended to **describe the constraints on the class iself, to make sure the constraint always follows the class** in diagrams.
