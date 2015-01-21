@@ -1,10 +1,12 @@
 [Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki)
 ***
-[Level of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
+* [Level of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
 
-Class and attribute names and (not) prefixes
+* [Namespaces](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Namespaces) - the connection between UML packages and XML namespaces
 
-Abstract classes
+* Class and attribute names and (not) prefixes
+
+* Abstract classes
 
 **Definitions in models** 
 * ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 8
@@ -18,16 +20,15 @@ Abstract classes
 **Stereotypes**
 * what they mean and how we use them
 
-Multiplicity 
+* Multiplicity 
 
-Roles
+* Roles
 
-[Composition vs Aggregation vs Association](http://bellekens.com/2010/12/20/uml-composition-vs-aggregation-vs-association/)
+* [Composition vs Aggregation vs Association](http://bellekens.com/2010/12/20/uml-composition-vs-aggregation-vs-association/)
 
 **Associations**
 * Navigability 
 * ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 12-13
+*[Attribute or Association](http://bellekens.com/2011/08/10/uml-best-practice-attribute-or-association/)
 
-[Attribute or Association](http://bellekens.com/2011/08/10/uml-best-practice-attribute-or-association/)
-
-Connecting attributes to data types
+* Connecting attributes to data types
