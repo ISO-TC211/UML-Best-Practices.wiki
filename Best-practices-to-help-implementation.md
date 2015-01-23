@@ -1,7 +1,7 @@
 [Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki)
 ***
 
-* Iterative approach to standardization and implementation - ref suggested resolution at the 39th plenary
+* Iterative approach to standardization and implementation - ref resolution at the 39th plenary
 
 * [Namespaces](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Namespaces) - the connection between UML packages and XML namespaces
 
