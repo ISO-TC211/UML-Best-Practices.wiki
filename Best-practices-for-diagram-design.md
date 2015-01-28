@@ -18,7 +18,6 @@
 
 * [Illustrating constraints](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Constraints)
 
-* [Extending models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Extending_models)
-
+* [Extending models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Extending-models)
 
 
