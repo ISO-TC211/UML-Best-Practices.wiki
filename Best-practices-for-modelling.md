@@ -33,3 +33,5 @@
 *[Attribute or Association](http://bellekens.com/2011/08/10/uml-best-practice-attribute-or-association/)
 
 * Connecting attributes to data types
+
+* [Extending existing models[(https://github.com/ISO-TC211/UML-Best-Practices/wiki/Extending-models)
