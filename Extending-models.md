@@ -1,0 +1,1 @@
+Experiences and best practices from extending INSPIRE models to national models, from the ELF project etc
