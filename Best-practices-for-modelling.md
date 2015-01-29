@@ -34,4 +34,4 @@
 
 * Connecting attributes to data types
 
-* [Extending existing models[(https://github.com/ISO-TC211/UML-Best-Practices/wiki/Extending-models)
+* [Extending or profiling existing models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Extending-and-profiling-models)
