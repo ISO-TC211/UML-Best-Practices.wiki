@@ -7,5 +7,5 @@
 
 * [Dependencies](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Dependencies) - avoid dependencies that makes implementation unecessary complex
 
-* Implementing and maintaining code lists
+* Implementing and maintaining [code lists](https://github.com/ISO-TC211/UML-Best-Practices/wiki/code-lists)
 
