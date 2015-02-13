@@ -6,7 +6,7 @@
 
 * [Less is more](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Less-is-more) - few elements and few perspectives for one diagram
 
-* [Orthogonality](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Orthogonality) - arrange elements and connectors orthogonaly
+* [Orthogonality](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Orthogonality) - arrange elements and connectors orthogonally
 
 * [Illustrate classes from other standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Illustrate-classes-from-other-standards)
 
