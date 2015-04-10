@@ -6,6 +6,6 @@
 
 * [Reference material](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Reference-material) - some helpful documents
 
-* [Abstraction levels](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Abstraction-levels)
+* [Levels of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
 
 
