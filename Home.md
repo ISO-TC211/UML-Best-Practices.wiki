@@ -10,7 +10,7 @@ The purpose of this wiki is to collect and present best practices for modelling 
 
 * [Best practices to help implemetation](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-to-help-implementation)
 
-* [Relevant rules from standards](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Rules)
+* [Relevant requirements and recomendations](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Requirements-and-recomendations)
 
 * [Level of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
 
