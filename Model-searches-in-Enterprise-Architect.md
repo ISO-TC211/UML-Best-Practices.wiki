@@ -55,13 +55,14 @@ TODO
 
 If you have specified CLASSGUID and CLASSTYPE as part of the result set EA will render an according icon in front of each result line. Elements, Operations and Attributes can directly be opened via a double-click in the result set. Diagrams and Packages however do not open directly. Instead you have to locate them in the project browser via Alt-G and open from there [[Inside Enterprise Architect](https://leanpub.com/InsideEA "KILIAN, Thomas. Inside Enterprise Architect [online]. Leanpub, 2014. Available from: https://leanpub.com/InsideEA")] [[EA User Guide](http://www.sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Create+Search+Definitions%22&Realm=EA+User+Guide&external=true)].
 
-<pre> `select t_object.ea_guid as CLASSGUID, t_object.Object_Type as CLASSTYPE (, ...) from t_object
+```sql
+select t_object.ea_guid as CLASSGUID, t_object.Object_Type as CLASSTYPE (, ...) from t_object
 select t_attribute.ea_guid as CLASSGUID, 'Attribute' as CLASSTYPE (, ...) from t_attribute
 select t_connector.ea_guid as CLASSGUID, t_connector.Connector_Type as CLASSTYPE (, ...) from t_connector
 select t_diagram.ea_guid as CLASSGUID, t_diagram.Diagram_Type as CLASSTYPE (, ...) from t_diagram
 select t_package.ea_guid as CLASSGUID, 'Package' AS CLASSTYPE (, ...) from t_package
-select t_operation.ea_guid as CLASSGUID, 'Operation' AS CLASSTYPE (, ...) from t_operation` 
-</pre>
+select t_operation.ea_guid as CLASSGUID, 'Operation' AS CLASSTYPE (, ...) from t_operation
+```
 
 ## Tags
 
