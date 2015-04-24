@@ -1,3 +1,5 @@
+[Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki) [Basic UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Basic-UML)
+***
 # Searching an EA Model
 
 In EA, you can run [model searches](http://sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Model+Search%22&Realm=EA+User+Guide&external=true) in order to quickly find elements of interest (not to confuse with searching using the Find in Project Browser button, accessible from the [Project Browser Toolbar](http://sparxsystems.com/cgi-bin/search/search.pl?Terms=%22Project+Browser+Toolbar%22&Realm=EA+User+Guide&external=true)). Searches are accessible via Edit | Find in Project or Edit | Search in Model (Ctrl-F or Ctrl+Alt+A). Select a search in the Search drop-down list and click on the Run button.
