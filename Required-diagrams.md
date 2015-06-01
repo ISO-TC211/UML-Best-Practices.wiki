@@ -2,7 +2,7 @@
 
 ***
 
-ISO19103 - Conseptual Schema Language have rules and recomendations for which diagrams should be included in a standard
+ISO19103 - Conseptual Schema Language have rules and recomendations for documentation of models, including which diagrams that should be part of the documentation. 
 
 Recommendation 16:
 For each package it is recommended to have a class diagram for the entire package
