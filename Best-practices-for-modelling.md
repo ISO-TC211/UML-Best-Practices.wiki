@@ -1,5 +1,11 @@
 [Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki)
 ***
+
+## Attributes
+* [Connecting attributes to data types](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Connecting-attributes-to-data-types)
+
+***
+## Under construction...
 * [Level of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
 
 * [Namespaces](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Namespaces) - the connection between UML packages and XML namespaces
@@ -29,9 +35,8 @@
 **Associations**
 * Navigability 
 * ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 12-13
+* [Attribute or Association](http://bellekens.com/2011/08/10/uml-best-practice-attribute-or-association/)
 
-*[Attribute or Association](http://bellekens.com/2011/08/10/uml-best-practice-attribute-or-association/)
 
-* Connecting attributes to data types
-
+Profiles
 * [Extending or profiling existing models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Extending-and-profiling-models)
