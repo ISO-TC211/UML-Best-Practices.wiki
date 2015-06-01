@@ -3,6 +3,7 @@
 
 ## Attributes
 * [Connecting attributes to data types](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attributes-and-data-types)
+* [Attribute or Association](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attribute-or-association)
 
 ***
 ## Under construction...
@@ -35,7 +36,7 @@
 **Associations**
 * Navigability 
 * ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 12-13
-* [Attribute or Association](http://bellekens.com/2011/08/10/uml-best-practice-attribute-or-association/)
+
 
 
 Profiles
