@@ -22,6 +22,3 @@ ISO19103 - Conseptual Schema Language have rules and recomendations on [what dia
 * [Harmonize sizes](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Harmonize-sizes)
 
 * [Illustrating constraints](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Constraints)
-
-* [Extending existing models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Extending-models)
-
