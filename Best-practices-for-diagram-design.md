@@ -4,7 +4,7 @@
 ***
 
 ## Required diagrams
-ISO19103 - Conseptual Schema Language have rules and recomendations for documentation of models, including [which diagrams that should be a part of the documentation](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Required-diagrams). 
+ISO19103 - Conceptual Schema Language have rules and recomendations for documentation of models, including [which diagrams that should be a part of the documentation](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Required-diagrams). 
 
 ## Designing class diagrams
 * **TBD:** ISO/TC211 should have standard [colors and fonts](Colors and fonts) in UML diagrams. Ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 16-17
