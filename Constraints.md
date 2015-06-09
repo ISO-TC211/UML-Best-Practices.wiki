@@ -46,5 +46,5 @@ The figure below shows the difference between constraints on the class itself, a
 
 ![Constraints](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Constraints.png)
 
-Constraints can be attached to attributes and associations too. However, there does not seem to be a way to display constraints attached to attributes them in diagrams.
+Constraints can be attached to attributes and associations too. However, there does not seem to be a way to display constraints attached to attributes in diagrams.
 
