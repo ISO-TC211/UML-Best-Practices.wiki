@@ -1,0 +1,2 @@
+# Attributes
+It is currently not possible to give attributes of a class different colors, see http://www.sparxsystems.com/cgi-bin/yabb/YaBB.cgi?num=1408114382/0#top and http://www.sparxsystems.com/cgi-bin/yabb/YaBB.cgi?num=1408101010/0#top
