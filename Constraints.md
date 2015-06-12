@@ -30,13 +30,19 @@ the GML application schema._". Which means that the GML application schemas does
 According to ISO19103, constraints may be described in a note that is attached to the element, or in the class itself, but: 
 * It is recommended to **describe the constraints on the class iself, to make sure the constraint always follows the class** in diagrams.
 
-# Constraints in Enterprise Architect
+# Tool support for constraints
+
+## Enterprise Architect
 
 In Enterprise Architect, constraints on a class/enumeration/data type are accessed from the properties, under _Constraints_. 
 * To write an OCL expression: select _Type_ = _OCL_. The natural language expression can be added
   * as the name of the constraint
   * in the constraint itself, using the comment syntax: /* ... */
 * To write a pure natural language expression: select _Type_ = _Invariant_
+
+Do not add the context part, since that is implied via the GUI.
+
+When saving a constraint with type OCL, EA will perform a (simple) syntax validation and will display a message about whether the OCL constraint is valid or not according to EA.
 
 To show constraints in a diagram:
 * To show contraints for all elements in a diagram: Select _Diagram_ - _Properties_ - _Elements_ and check _Constraints_ on.
@@ -48,3 +54,5 @@ The figure below shows the difference between constraints on the class itself, a
 
 Constraints can be attached to attributes and associations too. However, there does not seem to be a way to display constraints attached to attributes in diagrams.
 
+## ShapeChange
+See http://shapechange.net/app-schemas/constraints/
