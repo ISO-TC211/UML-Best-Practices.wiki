@@ -2,16 +2,26 @@
 
 The purpose of this wiki is to collect and present best practices for modelling geographic information in UML, and to make the models understandable for both machines and humans.  
 ***
+## Introduction
 * [Basic UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Basic-UML)
+
+* [Level of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
+
+***
+## Best practices 
+* [Relevant requirements and recomendations](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Requirements-and-recomendations)
 
 * [Best practices for modelling](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-modelling)
 
 * [Best practices for designing class diagrams](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
 
-* [Best practices to help implemetation](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-to-help-implementation)
+* [Best practices to help implementation](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-to-help-implementation)
 
-* [Relevant requirements and recomendations](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Requirements-and-recomendations)
+***
+## Model documentation
+* [Documentation of models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Documentation)
 
-* [Level of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
+***
+## More information
 
 * [Reference material](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Reference-material)
