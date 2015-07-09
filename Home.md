@@ -23,6 +23,8 @@ The purpose of this wiki is to collect and present best practices for modelling 
 * [Automated documentation of models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Documentation)
 
 ***
+## [Tools, scripts and searches](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Useful-tools-for-use-in-or-together-with-Enterprise-Architect)
+***
 ## More information
 
 * [Reference material](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Reference-material)
