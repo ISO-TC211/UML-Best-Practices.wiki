@@ -59,6 +59,5 @@ Constraints may be presented in in two different ways in UML diagrams: as a note
 
 In some cases it may be useful to show one particular constraint as a note attached to the element. This can be done by adding a note to the diagram and linking it to the element. Right click on the link, and select _Link this note to an element feature_. From the dialog, select _Feature Type_ = _Constraint_, and select the constraint from the _Feature_ list. 
 
-![Constraint as note](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Constraint as note.png)
-
+![Constraint as note](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Constraint_as_note.png)
 
