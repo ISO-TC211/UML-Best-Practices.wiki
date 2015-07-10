@@ -23,7 +23,7 @@ Diagrams with focus on specific parts of the model and the major classifiers in 
 
 ### Code lists, enumerations and data types
 Specific diagrams with all code lists and enumeration or all data types in a package are also useful. These classifisers are often reused in different parts of a model, and it is much help in having them all collected in one diagram. 
-![Example of code list diagram (From ISO19160-1:2015)](https://github.com/ISO-TC211/UML-Best-Practices/tree/master/Illustrations)
+![Example of code list diagram (From ISO19160-1:2015)](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Figure%206%20Core%20codelists%20in%20the%20address%20model.png)
 
 ### Context diagram for each classifier
 According to requirement 18 in ISO19103, all model classifiers shall be documented in a context diagram where all attributes, operations and all relationships that are navigable from the central classifier are displayed. Closely related classifiers may share context diagram, but remember that [less is more](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Less-is-more) here as well - few elements and few perspectives for one diagram improves readability.
