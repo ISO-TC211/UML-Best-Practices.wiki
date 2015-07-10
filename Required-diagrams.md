@@ -11,7 +11,7 @@ According to requirement 17 and requirement 21 in ISO19103, all package dependen
 ![Example package structure (from ISO19103:2015)](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Example%20package%20structure.png)
 
 ## Class diagrams
-The main rule for class diagram, independent of rules in ISO19103, is **that all classifiers (classes, cde lists, enumerations and data types) shall be presented in at least one diagram**
+The main rule for class diagram, independent of rules in ISO19103, is that **all classifiers (classes, code lists, enumerations and data types) shall be presented in at least one diagram**
 
 ### Overview diagrams
 According to recommendation 16 in ISO19103, each package should have a overview diagram which shows all classes, without operations, attributes and role names. Some attributes and associations may be shown if they are important for the context.
