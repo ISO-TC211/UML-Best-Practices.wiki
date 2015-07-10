@@ -14,5 +14,16 @@ In the diagram bellow, from ISO19157, the purpose is to illustrate the data qual
 
 You may have some overview diagrams with many elements. These diagrams should only show the elements and associations, not attributes. You may also want to hide role names for associations.
 
-* To view and hide attributes and constraints for one element in Enterprise Architect: Select _Element - Feature and Compartment Visibility_.
-* To view and hide attributes and constraints for all elements in a diagram: Select _Diagram - Properties - Element_.
+### Hide or view attributes:
+* To hide or view attributes, operations, constraints or notes for one element: Select _Element - Feature and Compartment Visibility_ (Or press _Ctrl-Shift-Y_).
+* To hide or view attributes, operations, constraints or notes for all elements in a diagram: Select _Diagram_ (or press _F5_) _- Properties - Element_.
+
+### Hide or view role names:
+* To hide a role name (label): Right click on the label and select _Hide label_
+* To hide all labels for an association: Right click on the association and select _Visibility - Hide all labels_
+* To hide or view several lables: Right click on the association and select _Visibility - Set label visibility_
+
+### Hide or view associations:
+* To hide an association: Right click on the association and select _Visibility - Hide connector_
+* To hide or view several associations: Select _Diagram - Visible relations_ (or click _Ctrl+Shift+I_)
+* To hide or view all associations in a diagram: Select _Diagram (or press F5) - Properties - Connectors_, and check or uncheck _Show relationships_.
