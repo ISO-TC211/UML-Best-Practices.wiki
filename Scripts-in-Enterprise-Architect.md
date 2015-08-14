@@ -67,7 +67,7 @@ The sections below contain scripts present on this website.
 * [List elements and attributes that have no definitions](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Scripts/VBScript/Missing%20definitions.vbs)
 * [Sort elements in a package](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Scripts/VBScript/Sort%20elements.vbs)
 * [Get all latest for a selected package and subpackages, and not all other packages in the project](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Scripts/VBScript/VC_GetAllLates.vbs)
-* [Clean up version control - loop trough a selected package and subpackages, and resync status with VC Proovider](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Scripts/VBScript/VC_Resync%20status.vbs)
+* [Clean up version control - loop trough a selected package and subpackages, and resync status with VC Provider](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Scripts/VBScript/VC_Resync%20status.vbs)
 
 # More information
 * EA User Guide (in EA installation):
