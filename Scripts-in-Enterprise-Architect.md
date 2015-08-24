@@ -55,7 +55,7 @@ EA is shipped with examples, especially in JScript and VBScript, in the "Local S
 
 EA also contains some helpful scripting functions that can be used in other scripts. In order to use these functions, the EAScriptLib MDG Technology must be enabled  (Settings | MDG Technologies).
 
-![EAScriptLib MDG Technology](../blob/master/Illustrations/EAScriptLib%20MDG%20Technology.png)
+![EAScriptLib MDG Technology](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/EAScriptLib%20MDG%20Technology.png)
 
 The sections below contain scripts present on this website.
 
