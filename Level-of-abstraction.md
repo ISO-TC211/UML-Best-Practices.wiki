@@ -2,7 +2,7 @@
 ***
 
 ## Introduction
-> requirement 4 in ISO19103 states that a model shall have documented a clear description of its **level of abstraction**. 
+> Requirement 4 in ISO19103 states that a model shall have documented a clear description of its **level of abstraction**. 
 
 **“Level of abstraction”** refers to the amount of detail captured in a model, and **how specific that detail is to a particular implementation**. Models may range in abstraction from definitions of the underlying patterns in modeling, to definitions of concepts, through to platform-specific implementation specifications. 
 
