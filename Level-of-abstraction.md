@@ -2,7 +2,7 @@
 ***
 
 ## Introduction
-In ISO19103, requirement 4 states that a model shall have documented a clear description of its **level of abstraction**. Four main levels of abstraction are mentioned in ISO19103:
+In ISO19103, requirement 4 states that a model shall have documented a clear description of its **level of abstraction**. Four main levels of abstraction are described in ISO19103:
 
 A. Metamodels
 
