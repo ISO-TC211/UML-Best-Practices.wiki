@@ -1,5 +1,8 @@
 [Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki)
 ***
+## Names
+[Names of packages, classes and attributes](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Names)
+
 
 ## Attributes
 * [Connecting attributes to data types](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attributes-and-data-types)
@@ -11,7 +14,6 @@
 
 * [Namespaces](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Namespaces) - the connection between UML packages and XML namespaces
 
-* Class and attribute names and (not) prefixes
 
 * Abstract classes
 
