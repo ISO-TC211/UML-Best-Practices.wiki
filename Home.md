@@ -4,17 +4,15 @@ The purpose of this wiki is to collect and present best practices for modelling 
 ***
 ## Introduction
 * [Basic UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Basic-UML)
-
 * [Level of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
+* [Reference material](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Reference-material)
 
 ***
+
 ## Best practices 
 * [Relevant requirements and recomendations](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Requirements-and-recomendations)
-
 * [Best practices for modelling](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-modelling)
-
 * [Best practices for designing class diagrams](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
-
 * [Best practices to help implementation](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-to-help-implementation)
 
 ***
@@ -25,6 +23,3 @@ The purpose of this wiki is to collect and present best practices for modelling 
 ***
 ## [Tools, scripts and searches](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Useful-tools-for-use-in-or-together-with-Enterprise-Architect)
 ***
-## More information
-
-* [Reference material](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Reference-material)
