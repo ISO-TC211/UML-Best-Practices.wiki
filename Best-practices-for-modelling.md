@@ -1,7 +1,7 @@
 [Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki)
 ***
 ## Names
-[Names of packages, classes and attributes](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Names)
+[Names of packages, classes and attributes](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Naming-of-packages,-classes-and-attributes)
 
 
 ## Attributes
