@@ -5,7 +5,7 @@
 ISO19103 - Conceptual schema language - has one recomendation on font size in diagrams:
 > **Recommendation 15:** For the diagrams, readability concerns should be taken into account. Font size should be no smaller than 8 points after diagram scale is taken into account (a 12 pt font at 90% is 12*0.9 = 10.8 pt). 
 
-This recomendation also relates to the best practice [Less is more](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Less-is-more). The diagrams should be of a size that allows them to be printed with the recomended size. 
+This recomendation also relates to the best practice [Less is more](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Less-is-more). The diagrams should be of a size that allows them to be printed with the recomended font size. 
 
 The [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) have a convention to use
 > Arial as default model font.
