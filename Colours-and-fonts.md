@@ -23,5 +23,5 @@ For example, for national specifications related to INSPIRE, one may use colours
 ISO19160-1 - Addressing - Conceptual model - have reqirements and recomendations for documenting profiles, that may also be applied to other models (chapter 7.5.2):
 > To distinguish between base classes and profile-specific classes, it is recommended that a transparent background be used for (base) classes from the address model, and a shaded fill colour background for the profile-specific classes.
 
-# Attributes
+## Attributes
 It is currently not possible to give attributes of a class different colors, see http://www.sparxsystems.com/cgi-bin/yabb/YaBB.cgi?num=1408114382/0#top and http://www.sparxsystems.com/cgi-bin/yabb/YaBB.cgi?num=1408101010/0#top
