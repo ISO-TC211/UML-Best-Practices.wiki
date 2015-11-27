@@ -32,6 +32,9 @@ In other words: Lower camel case (camelCase) for attributes, operations, roles a
 
 Example: A class may be named **T**ransport**L**ink, and have attributes **v**alid**F**rom and **v**alid**T**o.
 
+> **Recommendation 13:** UML elements should keep names as short as practical. Use standard abbreviations if understandable, skip prepositions and drop verbs when they do not significantly add to the meaning of the name.
+
+
 ## Multilingual names
 ISO19109 has some requirements on how to handle names in multiple languages. Packages with applicatipon schemas shall always have a tagged value with the primary language:
 > **/req/multi-lingual/package:** A PACKAGE containing an application schema shall use a TAGGED VALUE "language" to indicate the primary language used for names and definitions in the application schema. The TAGGED VALUE shall use a
