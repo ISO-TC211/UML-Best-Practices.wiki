@@ -10,7 +10,7 @@ However, in some cases there may still be a value in the prefixes - for human re
 ISO19103 - Conceptual Schema Language - have several rules and recomandations for naming of packages, classes, attributes and roles. The main rule is 
 > **Requirement 16:** The names of UML elements shall be case-insensitive unique within their namespace and not contain white space.
 
-For implementation in GML, ISO19136 - GML in addition require that the name shall be an "NCName" as defined by W3C XML Namespaces. 
+For implementation in GML, ISO19136 - GML in addition require that the name shall be an "NCName" as defined by W3C XML Namespaces. **An NCName is more restricted than the requirement above, and can only contain normal letters, numbers and a few other characters ("-",".","_"), but no special characters like "!","#","?" etc. Also, NCName can not begin with a number, "." or "-", although they can appear later in an NCName**
 
 Remark: For attributes and roles, the namespace is the class. So according to this rule, the same attribute name may be used on different classes. But in addition, ISO19109 - Rules for application schemas - have a recomendation saying
 > **/rec/uml/property-name:** The name of an ATTRIBUTE, OPERATION or ASSOCIATION end should be unique within an Application Schema, or should have the same intention with respect to the CLASS owning the property as any other property with the same name in the Application Schema.
@@ -61,3 +61,8 @@ Feature types, attirbutes, roles and operations may use tagged values for the na
 > Where {Name} is the name in a desired language, and {language} is its language code, taken from IETF RFC 5646.
 
 Example: "Committee"@en
+
+## Real world name versus UML names
+Even though names of model elements shall be "precise and understandable technical names for classifiers", the fact that they shall not contain spaces and special characters often forces them to be different from real world names. For example, a transport link class will be "TransportLink", and functional road class will be "FunctionalRoadClass". For human readability, it may be good to have a real world name as an alias in addition. 
+> There are no rules or recomendations in the ISO19100 standards for the use of aliases. In Enterprise Architect, the fielad "alias" in Classes, attributes and associations may be used for this purpose. If there is a need for several alias, a tagged value may be applied (for instance a tagged value named "alias"). 
+
