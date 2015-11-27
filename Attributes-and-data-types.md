@@ -10,7 +10,7 @@ A common error in UML modelling is to assign an attribute type a name without li
 In the attribute table (t_attribute) in Enterprise Architect, attributes shall have a ClassifierID that links it to a data type element. **To make sure this link is correct, always select the data type from the model, instead of writing the name**. 
 
 Unfortunately, there is no predefined functionality in Enterprise Architect for controlling that the attributes are connected to data types. But this can be done with searches or scripting. 
-A sample script for checking data type connection can be found [here] (https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Scripts/Controll%20data%20type%20connection.vbs)
+A sample script for checking data type connection can be found [here] (https://github.com/ISO-TC211/UML-Best-Practices/tree/master/Scripts/VBScript)
 
 
 
