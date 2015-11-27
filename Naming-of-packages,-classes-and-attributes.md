@@ -8,36 +8,56 @@ However, in some cases there may still be a value in the prefixes - for human re
 
 ## Rules and recomendations 
 ISO19103 - Conceptual Schema Language - have several rules and recomandations for naming of packages, classes, attributes and roles. The main rule is 
-> Requirement 16: The names of UML elements shall be case-insensitive unique within their namespace and not contain white space.
+> **Requirement 16:** The names of UML elements shall be case-insensitive unique within their namespace and not contain white space.
 
 For implementation in GML, ISO19136 - GML in addition require that the name shall be an "NCName" as defined by W3C XML Namespaces. 
 
 Remark: For attributes and roles, the namespace is the class. So according to this rule, the same attribute name may be used on different classes. But in addition, ISO19109 - Rules for application schemas - have a recomendation saying
-> /rec/uml/property-name: The name of an ATTRIBUTE, OPERATION or ASSOCIATION end should be unique within an Application Schema, or should have the same intention with respect to the CLASS owning the property as any other property with the same name in the Application Schema.
-This recomendations is closely related to the recomandation /rec/general/property-name in the same standard, which is an recomandation for the general feature model (GFM).
+> **/rec/uml/property-name:** The name of an ATTRIBUTE, OPERATION or ASSOCIATION end should be unique within an Application Schema, or should have the same intention with respect to the CLASS owning the property as any other property with the same name in the Application Schema.
 
-
-
-
+This recomendations is closely related to the recomendation /rec/general/property-name in the same standard, which is an recomandation for the general feature model (GFM).
 
 Also, these recomendations from ISO19103 should be followed:
 > Recomendation 8: Names of UML elements should use precise and understandable technical names for classifiers, attributes, operations and parameters.
 
-> Recommendation 9: Names of UML elements should use short parameter names when the parameter container or type carries meaning.
+> **Recomendation 9:** Names of UML elements should use short parameter names when the parameter container or type carries meaning.
 
 Example: If the name of the class is "Building", an attribute should not be named "buildingName", only "name". 
 
-> Recommendation 10: Names of UML elements should combine multiple words as needed to form precise and understandable names without using any intervening characters (such as “_”, “-”or space).
+> **Recomendation 10:** Names of UML elements should combine multiple words as needed to form precise and understandable names without using any intervening characters (such as “_”, “-”or space).
 
-> Recommendation 11: For UML attributes and operation names, association roles and parameters, capitalize only the first letter of each word after the first word that is combined in a name. Capitalize the first letter of the first word for each name of a classifier, package, type specification and association names.
+> **Recomendation 11:** For UML attributes and operation names, association roles and parameters, capitalize only the first letter of each word after the first word that is combined in a name. Capitalize the first letter of the first word for each name of a classifier, package, type specification and association names.
 
 In other words: Lower camel case (camelCase) for attributes, operations, roles and parameters, Upper camel case (CamelCase) for packages, classes and associations.
 
 Example: A class may be named **T**ransport**L**ink, and have attributes **v**alid**F**rom and **v**alid**T**o.
 
-## Rules and recomendations from ISO19109
+## Multilingual names
+ISO19109 has some requirements on how to handle names in multiple languages. Packages with applicatipon schemas shall always have a tagged value with the primary language:
+> **/req/multi-lingual/package:** A PACKAGE containing an application schema shall use a TAGGED VALUE "language" to indicate the primary language used for names and definitions in the application schema. The TAGGED VALUE shall use a
+value taken from IETF RFC 5646.
 
+> A PACKAGE shall use a TAGGED VALUE "designation" to contain the name of the PACKAGE in an alternative language to the primary language.
 
+> The TAGGED VALUE may be repeated for multiple languages. The value shall be formatted according to the pattern:
 
-Multilingual - /req/multi-lingual/package and /req/multi-lingual/feature
+> “{Name}”@{language}
 
+> Where {Name} is the name in a desired language, and {language} is its language code, taken from IETF RFC 5646.
+
+EXAMPLE “Observations et Mesures”@fr
+
+Feature types, attirbutes, roles and operations may use tagged values for the name in alternative languages:
+> **/req/multi-lingual/feature:**  A FeatureType or PropertyType shall use a TAGGED VALUE "designation" to record its name in an alternative language to the primary language. 
+
+> A FeatureType or PropertyType shall use a TAGGED VALUE “definition” to record its textual definition in an alternative language to the primary language.
+
+> The TAGGED VALUEs “designation”, “definition” and “description” may be repeated for multiple languages.
+
+> The value of these TAGGED VALUEs shall be formatted according to the pattern:
+
+> “{Name}”@{language}
+
+> Where {Name} is the name in a desired language, and {language} is its language code, taken from IETF RFC 5646.
+
+Example: "Committee"@en
