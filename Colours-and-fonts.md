@@ -1,15 +1,19 @@
 [Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki) [Diagram design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
 ***
 
-Ref INSPIRE Repository tutorial page 16-17: 
-https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf
+## Font size
+ISO19103 - Conceptual schema language - has one recomendation on font size in diagrams:
+> Recommendation 15: For the diagrams, readability concerns should be taken into account. Font size should be no smaller than 8 points after diagram scale is taken into account (a 12 pt font at 90% is 12*0.9 = 10.8 pt). 
 
-Recommendation 15 in ISO/DIS19103:
-For the diagrams, readability concerns should be taken into account. Font size
-should be no smaller than 8 points after diagram scale is taken into account (a 12 pt
-font at 90% is 12*0.9 = 10.8 pt).
-Also relates to https://github.com/ISO-TC211/UML-Best-Practices/wiki/Less-is-more
+This recomendation also relates to the best practice [Less is more](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Less-is-more). The diagrams should be of a size that allows them to be printed with the recomended size. 
 
+The [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) have a convention to use
+> Arial as default model font.
+
+It is recomended to follow this rule for models outside INSPIRE as well-
+
+
+## Colours
 Note from Southampton: Figures in ISO standards (documents) shall not have colours. But the HM can have colours. Ask Sparx about the possibility of having different colours on attributes. Describe how to use colours etc. Ref OS Road map. When using colours: Provide a key
 
 From ISO19160-1:
