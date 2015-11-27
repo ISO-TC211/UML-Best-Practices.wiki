@@ -16,11 +16,11 @@ It is recomended to follow this rule for all models.
 Using different colours may be a way to communicate that some classes have been imported from other feature catalogues etc, but it is important to be aware that 
 > colours are not a part of the model, they are only a graphical presentation. No model semantics can be stored in the colours.
 
-Also, figures in ISO standards (the documents) shall not have colours. But colours can still be used in the diagrams, both for ISO Models and other models. But the diagrams must be [exported](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Diagram-export) in black and white for use in ISO Standards and other documents with the same requirements. 
+Also, figures in ISO standards (the documents) shall not have colours. But colours can still be used in the diagrams, both for ISO models and other models. But the diagrams must be [exported](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Diagram-export) in black and white for use in ISO Standards and other documents with the same requirements. 
 For example, for national specifications related to INSPIRE, one may use colours for INSPIRE classes. But always: 
 > When using colours in diagrams: Provide a key (legend) for the colours.
 
-ISO19160-1 - Addressing - Conceptual model - have reqirements and recomendations for documenting profiles, that may also be applied to other models (chapter 7.5.2):
+ISO19160-1 - Addressing - Conceptual model - have reqirements and recomendations for documenting profiles of the standard. These may also be applied to other models (chapter 7.5.2):
 > To distinguish between base classes and profile-specific classes, it is recommended that a transparent background be used for (base) classes from the address model, and a shaded fill colour background for the profile-specific classes.
 
 ## Attributes
