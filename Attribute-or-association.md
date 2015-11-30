@@ -1,8 +1,6 @@
 [Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki) [Modelling](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-modelling)
 
-***
-**Short version: Use associations for classes and attributes for data types**
-***
+> **Short version: Use associations for classes and attributes for data types**
 
 This page is inspired by Geert Bellkeens' blog post [Attribute or Association](http://bellekens.com/2011/08/10/uml-best-practice-attribute-or-association/).
 
