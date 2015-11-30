@@ -17,6 +17,7 @@ The purpose of this wiki is to collect and present best practices for modelling 
 
 ***
 ## Model documentation
+* [Versions](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Model-versions)
 * [Exporting diagrams to image files] (https://github.com/ISO-TC211/UML-Best-Practices/wiki/Diagram-export)
 * [Automated documentation of models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Documentation)
 
