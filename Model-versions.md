@@ -15,30 +15,30 @@ This class is being used by several other standards, and since the name is reuse
 It is not possible to see from this search which class is from different versions of ISO19115. The dates (in particular "Modified") may give an idea, but they can not be depended upon, as they are set and updated automatically by enterprise Architect. 
 
 ## Status, Phase and Version
-Enterprise Architect has some usefull metadata on elements and packages: Status, Phase and Version. These parameters are usefull for identifying versions, and may be set for all packages and elements in one operation: [Project Browser | Right-click on Package | Advanced | Update Package Status](http://sparxsystems.com/enterprise_architect_user_guide/12.1/project_management/updatepkgstatus.html)
+Enterprise Architect has some useful metadata on elements and packages: Status, Phase and Version. These parameters are useful for identifying versions, and may be set for all packages and elements in one operation: [Project Browser | Right-click on Package | Advanced | Update Package Status](http://sparxsystems.com/enterprise_architect_user_guide/12.1/project_management/updatepkgstatus.html)
+
+### Status
+Status is based on a predefined codelist: Approved, Implemented, Mandatory, Proposed, Validated. For conceptual models in ISO/TC211-standards and similar, the most relevant values are 
+* **Approved** - UML models for offical standards and technical specifications
+* **Proposed** - UML models for standards and technical specification in development
+* **Implemented** - UML models for implementation schemas
+
+### Phase
+Phase is free text, but for ISO/TC211 models it will be natural to use the official phases:
+* WD - Working Draft
+* CD - Commitee Draft
+* DIS - Draft International Standard
+* FDIS - Final Draft International Standard
+* IS - International Standard
+
+* DTS - Draft Technical Specification
+* TS - Technical Specification
+
+### Version
+Version is also free text. For ISO/TC211 models the value should be the year the model was published. 
+
 
 **...example CI_Citation with status, phase and version**
-
-**...rules for setting status, phase and version**
-
-### Status:
-Approved
-Proposed
-
-### Phase:
-* WD
-* CD
-* DIS
-* FDIS
-* IS
-
-* DTS
-* TS
-
-### Version:
-Year published
-
-
 
 
 
