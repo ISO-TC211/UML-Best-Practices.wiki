@@ -14,6 +14,18 @@ This class is being used by several other standards, and since the name is reuse
 
 It is not possible to see from this search which class is from different versions of ISO19115. The dates (in particular "Modified") may give an idea, but they can not be depended upon, as they are set and updated automatically by enterprise Architect. 
 
+## Status, Phase and Version
+Enterprise Architect has some usefull metadata on elements and packages: Status, Phase and Version. These parameters are usefull for identifying versions, and may be set for all packages and elements in one operation: [Project Browser | Right-click on Package | Advanced | Update Package Status](http://sparxsystems.com/enterprise_architect_user_guide/12.1/project_management/updatepkgstatus.html)
+
+**...example CI_Citation with status, phase and version**
+
+**...rules for setting status, phase and version**
+
+
+
+
+
+
 
 
 
