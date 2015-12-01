@@ -36,8 +36,12 @@ Phase is free text, but for ISO/TC211 models it will be natural to use the offic
 ### Version
 Version is also free text. For ISO/TC211 models the value should be the year the model was published. 
 
+## Example
+The following figure shows the search result for the class MI_Band before the status values have been updated.
+![MI_Band search without staus values](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Search_MI_Band.png)
 
-**...example CI_Citation with status, phase and version**
+And the next figure shows the same search with status values updated. It is much easier to identify the class one should use now.
+![Search for MI_Band with values updated](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Search_MI_Band_UpdatedStatus.png)
 
 
 
