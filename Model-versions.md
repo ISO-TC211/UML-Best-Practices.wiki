@@ -21,6 +21,22 @@ Enterprise Architect has some usefull metadata on elements and packages: Status,
 
 **...rules for setting status, phase and version**
 
+### Status:
+Approved
+Proposed
+
+### Phase:
+* WD
+* CD
+* DIS
+* FDIS
+* IS
+
+* DTS
+* TS
+
+### Version:
+Year published
 
 
 
