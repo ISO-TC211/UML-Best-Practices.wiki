@@ -25,14 +25,13 @@ Status is based on a predefined codelist: Approved, Implemented, Mandatory, Prop
 
 ### Phase
 Phase is free text, but for ISO/TC211 models it will be natural to use the official phases:
-* WD - Working Draft
-* CD - Commitee Draft
-* DIS - Draft International Standard
-* FDIS - Final Draft International Standard
-* IS - International Standard
-
-* DTS - Draft Technical Specification
-* TS - Technical Specification
+* **WD** - Working Draft
+* **CD** - Commitee Draft
+* **DIS** - Draft International Standard
+* **FDIS** - Final Draft International Standard
+* **IS** - International Standard
+* **DTS** - Draft Technical Specification
+* **TS** - Technical Specification
 
 ### Version
 Version is also free text. For ISO/TC211 models the value should be the year the model was published. 
