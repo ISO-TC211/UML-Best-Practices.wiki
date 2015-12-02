@@ -68,6 +68,7 @@ The sections below contain scripts present on this website.
 * [List name and package for referenced data types](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Scripts/VBScript/List%20data%20type%20references.vbs)
 * [List elements and attributes that have no definitions](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Scripts/VBScript/Missing%20definitions.vbs)
 * [Sort elements in a package](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Scripts/VBScript/Sort%20elements.vbs)
+* [Add packages to version control](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Scripts/VBScript/VC_Add%20subpackages.vbs)
 * [Get all latest for a selected package and subpackages, and not all other packages in the project](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Scripts/VBScript/VC_GetAllLates.vbs)
 * [Clean up version control - loop trough a selected package and subpackages, and resync status with VC Provider](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Scripts/VBScript/VC_Resync%20status.vbs)
 
