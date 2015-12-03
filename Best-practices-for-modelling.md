@@ -11,6 +11,9 @@
 * [Connecting attributes to data types](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attributes-and-data-types)
 * [Attribute or Association](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attribute-or-association)
 
+## Documentation
+* [Versions] (https://github.com/ISO-TC211/UML-Best-Practices/wiki/Model-versions)
+
 ***
 ## Under construction...
 * [Namespaces](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Namespaces) - the connection between UML packages and XML namespaces
