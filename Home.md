@@ -16,10 +16,10 @@ The purpose of this wiki is to collect and present best practices for modelling 
 * [Best practices to help implementation](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-to-help-implementation)
 
 ***
-## Model documentation
+## [Model documentation](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Documentation)
+* [Automated documentation of models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/DocumentationOfUmlModels)
 * [Versions](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Model-versions)
 * [Exporting diagrams to image files] (https://github.com/ISO-TC211/UML-Best-Practices/wiki/Diagram-export)
-* [Automated documentation of models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Documentation)
 
 ***
 ## [Tools, scripts and searches](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Useful-tools-for-use-in-or-together-with-Enterprise-Architect)
