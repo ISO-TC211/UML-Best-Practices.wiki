@@ -1,7 +1,7 @@
 [Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki)
 ***
 ## Basic UML
-* Short introduction to UML - something like chapter 5.4 in ISO19136-GML
+* [Introduction to UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML)
 * [Levels of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
 
 ## Use of Enterprise Architect
