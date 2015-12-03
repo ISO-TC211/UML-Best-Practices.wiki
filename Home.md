@@ -24,7 +24,8 @@ The purpose of this wiki is to collect and present best practices for modelling 
 ***
 ## [Tools, scripts and searches](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Useful-tools-for-use-in-or-together-with-Enterprise-Architect)
 * [Writing scripts](Scripts in Enterprise Architect)
-* [Script samples - VB](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Scripts-in-Enterprise-Architect#vbscript)
+* [Script samples - VBScript](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Scripts-in-Enterprise-Architect#vbscript)
 * [Writing searches](Model searches in Enterprise Architect)
 * [ShapeChange plugin](http://kartverket.no/standarder/sosi/programmer-og-verktoy/)
+
 ***
