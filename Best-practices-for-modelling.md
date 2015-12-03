@@ -1,11 +1,9 @@
 [Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki)
 ***
 
-## [Level of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
+[Level of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
 
-## Names
 [Names of packages, classes and attributes](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Naming-of-packages,-classes-and-attributes)
-
 
 ## Attributes
 * [Connecting attributes to data types](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attributes-and-data-types)
