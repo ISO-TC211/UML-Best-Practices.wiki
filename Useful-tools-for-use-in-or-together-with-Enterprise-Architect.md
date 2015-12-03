@@ -4,4 +4,4 @@
 * [Writing searches](Model searches in Enterprise Architect)
 * [ShapeChange plugin](http://kartverket.no/standarder/sosi/programmer-og-verktoy/)
 
-* [Script samples - VB](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Scripts-in-Enterprise-Architect/_edit#vbscript)
+* [Script samples - VB](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Scripts-in-Enterprise-Architect#vbscript)
