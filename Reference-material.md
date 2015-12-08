@@ -3,9 +3,11 @@
 ### UML modelling of geographic information in ISO/TC211, OGC and INSPIRE
 * [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) - a good introduction to Enterprise Architect, modelling and working with a svn repository.
 * [OGC Domain modelling cookbook](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/11-107_OWS-8_Domain_Modelling_Cookbook.doc) - describes best practices for building and maintaining domain models for geographic information 
-* Introduction to the ISO/TC211 Harmonized model - [Loading the harmonized model](http://www.isotc211.org/hmmg/EArchitect/LoadingTheHarmonizedModel.doc)
-
 * [Domain Modelling using Hollow World](https://www.seegrid.csiro.au/wiki/AppSchemas/ModelingUsingHollowWorld)
+
+### SVN and version control
+* [Version Control Best Practices for Enterprise Architect](http://www.sparxsystems.com.au/WhitePapers/Version_Control.pdf)
+* Introduction to the ISO/TC211 Harmonized model - [Loading the harmonized model](http://www.isotc211.org/hmmg/EArchitect/LoadingTheHarmonizedModel.doc)
 
 ### Profiles
 * ISO/DIS 19160-1 Addressing Conceptual Model, Annex B, Guidelines for developing a profile
