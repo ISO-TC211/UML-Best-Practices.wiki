@@ -25,6 +25,7 @@ For conceptual models in ISO/TC211-standards and similar, the most relevant valu
 * **Proposed** - UML models for standards and technical specification in development
 * **Implemented** - UML models for implementation schemas
 * **Superseded** - UML models for superseeded standards.
+
 Other values may be applicable for national or regional models.
 
 ### Phase
@@ -36,6 +37,7 @@ Phase is free text, but for ISO/TC211 models it will be natural to use the offic
 * **IS** - International Standard
 * **DTS** - Draft Technical Specification
 * **TS** - Technical Specification
+
 Other values may be applicable for national or regional models.
 
 ### Version
