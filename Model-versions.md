@@ -18,10 +18,14 @@ It is not possible to see from this search which class is from different version
 Enterprise Architect has some useful metadata on elements and packages: Status, Phase and Version. These parameters are useful for identifying versions, and may be set for all packages and elements in one operation: [Project Browser | Right-click on Package | Advanced | Update Package Status](http://sparxsystems.com/enterprise_architect_user_guide/12.1/project_management/updatepkgstatus.html)
 
 ### Status
-Status is based on a predefined codelist: Approved, Implemented, Mandatory, Proposed, Validated. For conceptual models in ISO/TC211-standards and similar, the most relevant values are 
+Status is based on a predefined code list i Neterprise Architect: Approved, Implemented, Mandatory, Proposed, Validated. But this code list can be changed in **Project - Settings - Project Types - General Types**.
+
+For conceptual models in ISO/TC211-standards and similar, the most relevant values are 
 * **Approved** - UML models for offical standards and technical specifications
 * **Proposed** - UML models for standards and technical specification in development
 * **Implemented** - UML models for implementation schemas
+* **Superseded** - UML models for superseeded standards.
+Other values may be applicable for national or regional models.
 
 ### Phase
 Phase is free text, but for ISO/TC211 models it will be natural to use the official phases:
@@ -32,9 +36,11 @@ Phase is free text, but for ISO/TC211 models it will be natural to use the offic
 * **IS** - International Standard
 * **DTS** - Draft Technical Specification
 * **TS** - Technical Specification
+Other values may be applicable for national or regional models.
 
 ### Version
 Version is also free text. For ISO/TC211 models the value should be the year the model was published. 
+Other values may be applicable for national or regional models.
 
 ## Example
 The following figure shows the search result for the class MI_Band before the status values have been updated.
@@ -42,7 +48,6 @@ The following figure shows the search result for the class MI_Band before the st
 
 And the next figure shows the same search with status values updated. It is much easier to identify the class one should use now.
 ![Search for MI_Band with values updated](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Search_MI_Band_UpdatedStatus.png)
-
 
 
 
