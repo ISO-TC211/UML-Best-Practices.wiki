@@ -4,7 +4,7 @@
 * [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) - a good introduction to Enterprise Architect, modelling and working with a svn repository.
 * [OGC Domain modelling cookbook](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/11-107_OWS-8_Domain_Modelling_Cookbook.doc) - describes best practices for building and maintaining domain models for geographic information 
 * [Domain Modelling using Hollow World](https://www.seegrid.csiro.au/wiki/AppSchemas/ModelingUsingHollowWorld)
-* [Materials from the ‘Data modelling and model driven implementation of data distribution’-workshop (DMworkshop) in Copenhagen in January 2015] (http://www.eurosdr.net/workshops/eurosdragileogcjrcelf-workshop-%E2%80%98data-modelling-and-model-driven-implementation-data)
+* [Presentations from the workshop ‘Data modelling and model driven implementation of data distribution’](http://www.eurosdr.net/workshops/eurosdragileogcjrcelf-workshop-%E2%80%98data-modelling-and-model-driven-implementation-data) in Copenhagen in January 2015 
 
 ### SVN and version control
 * [Version Control Best Practices for Enterprise Architect](http://www.sparxsystems.com.au/WhitePapers/Version_Control.pdf)
