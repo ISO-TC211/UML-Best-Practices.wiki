@@ -51,13 +51,19 @@ stream.Close();
 `!INC`
 
 # Examples of useful scripts
+## Local Scripts
 EA is shipped with examples, especially in JScript and VBScript, in the "Local Scripts" script group (Tools | Scripting > Scripts).
 
+## EAScriptLib MDG
 EA also contains some helpful scripting functions that can be used in other scripts. In order to use these functions, the EAScriptLib MDG Technology must be enabled  (Settings | MDG Technologies).
 
 ![EAScriptLib MDG Technology](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/EAScriptLib%20MDG%20Technology.png)
 
+## Scripts provided by ISO/TC 211 members
 Example scripts on this page: https://github.com/ISO-TC211/UML-Best-Practices/tree/master/Scripts
+
+## Enterprise Architect VBScript Library
+Library of wrappers and scripts for Enterprise Architect automation using VBScript: https://github.com/GeertBellekens/Enterprise-Architect-VBScript-Library. See also this tutorial: http://community.sparxsystems.com/tutorials/919-how-to-use-the-enterprise-architect-vbscript-library.
 
 # More information
 * EA User Guide (in EA installation):
