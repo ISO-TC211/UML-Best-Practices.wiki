@@ -1,4 +1,16 @@
 [Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki) [Basic UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Basic-UML)
 ***
 
-Translate chapter 10 from SOSI Regler for UML-modellering
+## What is UML
+* UML is a graphical language for object oriented modeling
+* UML is short for Unified Modeling Language.
+* UML is developed by the Object Management Group (www.omg.org)
+* UML version 2.4.1 is an internasjonal standard numbered ISO 19505:2012.
+
+The graphical language consists of diagrams with graphical model elements. In addition, a modeling tool store textual definitions of model elements. If the graphic language is not enough, one may also enter keywords and restrictions in their own precise textual language.
+
+UML has many different kinds of diagrams to describe information, behavior, use cases and components.
+Geographic information is described mainly with 3 diagrams for static structure:
+* [Package diagrams](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Required-diagrams#package-dependency-diagrams) shows packages and relationships between them.
+* [Class diagram](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Required-diagrams#class-diagrams) shows the classes and associations between them. Class diagram shows the classes' names and attributes.
+* [Object Diagrams or Instance diagrams](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Required-diagrams#instance-diagrams) can display real bodies that describe the real world.
