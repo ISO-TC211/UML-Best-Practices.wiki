@@ -52,7 +52,7 @@ Associations between classes are represented with lines that connect the classes
 * Each navigable end shall have a **role name and multiplicity** (number of possible instances of the conection).
 * Associations with an **open diamond** shows that the class on the diamond side have a collection of individual components from the other end. This is called aggregation.
 * Associations with a **filled diamond** shows that the class on the diamond side own the components from the other end. 
-* * Inheritance between classes are represented with lines and an open triangle at the end of the class the inheritance comes from.
+* *Inheritance* between classes are represented with lines and an open triangle at the end of the class the inheritance comes from.
 
 ### Notes
 Notes are rectangles with one folded corner. They may be used for additional information in free text, and may be connected to model elements with a dashed line.
