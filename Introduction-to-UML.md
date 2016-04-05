@@ -60,5 +60,5 @@ Notes are rectangles with one folded corner. They may be used for additional inf
 ## Model elements in object diagrams
 ![Instance diagram](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Instance%20example.png)
 
-Objects are represented in diagrams as rectangleswith an area on top for **name:class name (underlined)**, and an area bellow with a list of **attribute=value**. 
-Links between objects illustrate instances of associations. 
+* Objects are represented in diagrams as rectangleswith an area on top for **name:class name (underlined)**, and an area bellow with a list of **attribute=value**. 
+* **Links **between objects illustrate instances of **associations**. 
