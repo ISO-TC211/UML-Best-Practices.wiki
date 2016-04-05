@@ -38,10 +38,10 @@ Use case diagrams and sequence play an important role in the process of developi
 
 `TBD: Further description and examples of Use Case Diagrams`
 
-# Instance diagrams
-Instance diagrams play an important role in understanding and testing models. Examples of instance diagrams in ISO/TC211 can be found in ISO19160-1. When developing a profile of ISO19160-1, instance diagrams for a few sample addresses are mandatory.
+# Object diagrams
+Object diagrams with instances of classes play an important role in understanding and testing models. Examples of object diagrams in ISO/TC211 can be found in ISO19160-1. When developing a profile of ISO19160-1, object diagrams for a few sample addresses are mandatory.
 
-The figure bellow shows an instance diagram for the INSPIRE Profile of ISO19160-1.
-![INSPIRE Address profile - instance diagram](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/INSPIRE%20Profile%20-%20Instance%20Examples.png)
+The figure bellow shows an object diagram for the INSPIRE Profile of ISO19160-1.
+![INSPIRE Address profile - object diagram](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/INSPIRE%20Profile%20-%20Instance%20Examples.png)
 
 
