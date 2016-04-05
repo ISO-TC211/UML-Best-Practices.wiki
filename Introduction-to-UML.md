@@ -27,7 +27,7 @@ In the diagram below, the package _Lineage information_ contains classes that ne
 ![Simple package diagram](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Simple%20Package%20diagram.png)
 
 ## Model elements in class diagrams
-[Example class diagram]()
+[Example class diagram](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Example%20class%20diagram.png)
 
 ### Classes
 Classes are represented in diagrams as rectangles with areas for **name**, **attributes** and **operations**. In addition, areas for **constraints** and **tagged values** may also be shown. 
