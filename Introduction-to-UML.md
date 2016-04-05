@@ -14,7 +14,7 @@ UML has many different kinds of diagrams to describe information, behavior, use 
 Geographic information is described mainly with 3 diagram types for static structure:
 * [Package diagrams](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Required-diagrams#package-dependency-diagrams) shows packages and relationships between them.
 * [Class diagram](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Required-diagrams#class-diagrams) shows the classes and associations between them. Class diagram shows the classes' names and attributes.
-* [Object Diagrams or Instance diagrams](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Required-diagrams#instance-diagrams) can display real instances that describe the real world.
+* [Object Diagrams](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Required-diagrams#object-diagrams) can display real instances that describe the real world.
 
 The diagrams show the different types of model elements graphically.
 
