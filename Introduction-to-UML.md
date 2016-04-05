@@ -31,7 +31,7 @@ In the diagram below, the package _Lineage information_ contains classes that ne
 
 ### Classes
 Classes are represented in diagrams as rectangles with areas for **name**, **attributes** and **operations**. In addition, areas for **constraints** and **tagged values** may also be shown. 
-* Abstract classes have their name written in _Italic_. Such classes may not be instanciated. 
+* **Abstract classes** have their name written in _Italic_. Such classes may not be instanciated. 
 * Attributes are presented with **attribute name**, **data type** and **mulitplicity** - the number of possible occurences - in brackets
 * Multiplicity [0..1] means none or one, [0..*] means none to many, etc. No value means exactly one.
 
