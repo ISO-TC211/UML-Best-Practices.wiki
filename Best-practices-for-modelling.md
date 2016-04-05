@@ -15,6 +15,12 @@
 * [Attribute or Association](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attribute-or-association)
 * [Multiplicity](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#classes)
 
+## Associations
+* [Types of associations](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#associations)
+* [Roles and navigability](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#associations)
+* [Composition or Aggregation or Association](http://bellekens.com/2010/12/20/uml-composition-vs-aggregation-vs-association/)
+* ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 12-13
+
 ***
 ## Under construction...
 * [Namespaces](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Namespaces) - the connection between UML packages and XML namespaces
@@ -29,13 +35,6 @@
 * OCL: ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 10-11
 * Display: ref ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 14
 
-
-* Roles
-* [Composition vs Aggregation vs Association](http://bellekens.com/2010/12/20/uml-composition-vs-aggregation-vs-association/)
-
-**Associations**
-* Navigability 
-* ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 12-13
 
 Profiles
 * [Extending or profiling existing models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Extending-and-profiling-models)
