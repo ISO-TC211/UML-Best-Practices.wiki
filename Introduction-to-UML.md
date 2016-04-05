@@ -32,8 +32,8 @@ In the diagram below, the package _Lineage information_ contains classes that ne
 ### Classes
 Classes are represented in diagrams as rectangles with areas for **name**, **attributes** and **operations**. In addition, areas for **constraints** and **tagged values** may also be shown. 
 * Abstract classes have their name written in _Italic_. Such classes may not be instanciated. 
-* Attributes are presented with **attribute name**, **data type** and **mulitplicity**- the number of possible occurences - in brackets
-* Multiplicity [0..1] means none or one, [0..*] means none to many, etc. No value means exatly one.
+* Attributes are presented with **attribute name**, **data type** and **mulitplicity** - the number of possible occurences - in brackets
+* Multiplicity [0..1] means none or one, [0..*] means none to many, etc. No value means exactly one.
 
 ### Stereotypes
 Above the name of classes and packages there may be a stereotype name in quotes. Stereotypes are used to extend the basic UML elements and give them different meanings. ISO19103 - Conceptual Schema Language and ISO19109 - Rules for application schemas defines the stereotypes that are to be used for models of geographic information. Stereotype names are not case sensitive, but the style used in ISO19103 and ISO19109 should be used:
