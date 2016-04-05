@@ -58,3 +58,7 @@ Associations between classes are represented with lines that connect the classes
 Notes are rectangles with one folded corner. They may be used for additional information in free text, and may be connected to model elements with a dashed line.
 
 ## Model elements in object diagrams
+![Instance diagram](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Instance%20example.png)
+
+Objects are represented in diagrams as rectangleswith an area on top for name:class name (underlined), and an area bellow with attributes=value. 
+Links between objects illustrate instances of associations. 
