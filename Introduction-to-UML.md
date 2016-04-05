@@ -26,10 +26,35 @@ In the diagram below, the package _Lineage information_ contains classes that ne
 
 ![Simple package diagram](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Simple%20Package%20diagram.png)
 
-
-
-
-
 ## Model elements in class diagrams
+[Example class diagram]()
+
+### Classes
+Classes are represented in diagrams as rectangles with areas for **name**, **attributes **and **operations**. In addition, areas for **constraints ** and **tagged values** may also be shown. 
+* Abstract classes have their name written in _Italic_. Such classes may not be instanciated. 
+* Attributes are presented with **attribute name** and **mulitplicity **- the number of possible occurences - in brackets
+* [0..1] means none or one, [0..*] means none to many, etc. No value means exatly one.
+
+### Stereotypes
+Above the name of classes and packages there may be a stereotype name in quotes. Stereotypes are used to extend the basic UML elements and give them different meanings. ISO19103 - Conceptual Schema Language and ISO19109 - Rules for application schemas defines the stereotypes that are to be used for models of geographic information. Stereotype names are not case sensitive, but the style used in ISO19103 and ISO19109 should be used:
+* Packages with stereotype **"ApplicationSchema"** contains feature types. This stereotype is important for realization in GML.
+* Classes with stereotype **"FeatureType"** represent geographic objecttypes. This stereotype is important for realization in GML.
+* Classes with stereotype **"dataType"** are sets of properties without identity. Such classes can not exist as single instances, only as attributes or components in other classes.
+* Classes with stereotype **"enumeration"** are fixed lists of possible values. Attributes that use such lists may only take values from the list. 
+* Classes with stereotype **"CodeList"** are extendable lists of possible values.
+* Classes with stereotype **"interface"** are conceptual classes. Such classes can not be used directly in data sets, they must be realized in other classes
+* Classes with stereotype **"Union"** contains a list of types where only one may be used in one instance.
+
+### Associations 
+Associations between classes are represented with lines that connect the classes
+* Associations may have **association names**.
+* Associations may also have a given **direction**. This is illustrated with arrows that show the direction the association is navigable.
+* Each navigable end shall have a **role name and multiplicity** (number of possible instances of the conection).
+* Associations with an **open diamond** shows that the class on the diamond side have a collection of individual components from the other end. This is called aggregation.
+* Associations with a **filled diamond** shows that the class on the diamond side own the components from the other end. 
+* * Inheritance between classes are represented with lines and an open triangle at the end of the class the inheritance comes from.
+
+### Notes
+Notes are rectangles with one folded corner. They may be used for additional information in free text, and may be connected to model elements with a dashed line.
 
 ## Model elements in object diagrams
