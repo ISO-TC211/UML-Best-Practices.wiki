@@ -13,8 +13,8 @@ The graphical language consists of diagrams with graphical model elements. In ad
 UML has many different kinds of diagrams to describe information, behavior, use cases and components.
 Geographic information is described mainly with 3 diagram types for static structure:
 * [Package diagrams](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#model-elements-in-package-diagrams) shows packages and relationships between them.
-* [Class diagram](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Required-diagrams#class-diagrams) shows the classes and associations between them. Class diagram shows the classes' names and attributes.
-* [Object Diagrams](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Required-diagrams#object-diagrams) can display real instances that describe the real world.
+* [Class diagram](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#model-elements-in-class-diagrams) shows the classes and associations between them. Class diagram shows the classes' names and attributes.
+* [Object Diagrams]https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#model-elements-in-object-diagrams) can display real instances that describe the real world.
 
 The diagrams show the different types of model elements graphically.
 
