@@ -20,7 +20,7 @@ The diagrams show the different types of model elements graphically.
 
 ## Model elements in package diagrams
 * A UML package is a container for a group of elements, and is represented by a **tabbed folder** in package diagrams.
-* Package **dependencies **shows that classes in one package need classes from another package. This is illustrated with a **dashed arrow**, pointing to the package which the other package is depending on. 
+* Package **dependencies** shows that classes in one package need classes from another package. This is illustrated with a **dashed arrow**, pointing to the package which the other package is depending on. 
 
 In the diagram below, the package _Lineage information_ contains classes that need classes from the package _Citation and responsible party information_. More specific - several classes in Lineage information have attributes with data type CI_Citation, which again is defined in _Citation and responsible party information_.
 
