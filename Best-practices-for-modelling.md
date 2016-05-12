@@ -8,6 +8,7 @@
 
 ## Classes
 * [Stereotypes](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#stereotypes)
+* [Generalization and specialization](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Generalization)
 * [Abstract classes] (https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#classes)
 
 ## Attributes
