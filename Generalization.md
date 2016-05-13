@@ -19,7 +19,9 @@ For example, the attributes on each subclass under _DQ_Result_ apply only to a s
 ## Generalization into superclasses
 >the main motivation for generalization into superclasses is when several classes are variations of the same concept, with the same attributes, association and/or operations. 
 
-For example, in the figures above: Both _Car_ and _Train_ is a kind of vehicle, and may have a number of passengers. And all the subclasses under DQ_Result are kinds of results, with possible dates and scopes. When the question comes up if whether or not classes can be generalized into a superclass, two simple rules shall be concerned: 
+For example, in the figures above: Both _Car_ and _Train_ is a kind of vehicle, and may have a number of passengers. And all the subclasses under _DQ_Result_ are kinds of results, with possible dates and scopes. By using the superclasses _Vehicle_ and _DQ_Result_, the amount of duplication is reduced, and we make sure the same concept is used for all subclasses.
+
+When the question comes up if whether or not classes can be generalized into a superclass, two simple rules shall be concerned: 
  
 >* **100% rule**: All of the superclass's required attributes and associations must be applicable also for the subclass
 * **Is a-rule**: In a natural language - test the sentence _subclass_ is a _superclass_ (train is a vehicle)
