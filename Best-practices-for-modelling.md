@@ -10,7 +10,7 @@
 * [Stereotypes](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#stereotypes)
 * [Generalization and specialization](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Generalization)
 * [Abstract classes] (https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#classes)
-* [Class or data type](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Class-or-data-type)
+* [Feature type or data type](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Feature-type-or-data-type)
 
 ## Attributes
 * [Connecting attributes to data types](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attributes-and-data-types)
