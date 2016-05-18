@@ -1,7 +1,13 @@
-Conceptual classes in UML modelas may represent physical objects like rivers, roads or buildings, but also more abstract objects like organisations, transactions or observations. Identifying conceptual [classes](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#classes) is the first and probably the most important step of domain modeling, and the question often arises whether something is a conceptual class (feature type within ISO/TC211) or an attribute to a class, with an according data type. 
+[Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki) [Modelling](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-modelling)
 
-A data type is a special kind of classifier, similar to a class. It differs from a class in that instances of a data type are identified only by their value. In other words - it does not exist as identifiable instances of its own, only as values for one or more attributes. Data types are typically used when it is not meaningful with unique identification of a single value (or a set of values). 
+***
+Conceptual classes in UML models may represent physical objects like rivers, roads or buildings, but also more abstract objects like organisations, transactions or observations. Identifying conceptual [classes](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#classes) is the first and probably the most important step of domain modeling. 
 
-There is no strict answear to the question of when to use conceptual classes versus data types, but a basic rule in UML modeling is to keep the model and the implmentation of the model as simple as possible.  
+A data type is a special kind of classifier, similar to a class. It differs from a class in that instances of a data type are identified only by their value. In other words - it does not exist as identifiable instances of its own, only as values for one or more attributes (or associations). Data types are typically used when it is not meaningful with unique identification of a single value (or a set of values). 
 
-> **In cases of doubt - use conceptual classes instead of data types**
+The question will often arise whether something is a feature type or an attribute with a data type. There is no strict answear to this, but a basic rule in UML modeling is to keep the model and the implementation of the model as simple as possible. And remember that the values of a data type will not exist on its own, only as values on the related feature type. Indiscriminate use of complex data types will increase the amount of data within an instance of a feature type. For example in GML: While one may use xlink:href for associations to a class, associations to data types will alway be inline, since the data type instance does not exist outside of the main object.
+
+Therefore, it is prefered to use feature types above data type. Follow this basic rule:
+> **In cases of doubt - use feature types instead of data types**
+
+See also [this article](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attribute-or-association) on attributes and assoiciations.
