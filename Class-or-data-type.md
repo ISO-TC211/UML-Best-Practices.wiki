@@ -10,4 +10,4 @@ The question will often arise whether something is a class (feature type in ISO/
 Therefore, it is prefered to use feature types above data type. Follow this basic rule:
 > **In cases of doubt - use classes instead of data types**
 
-See also [this article](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attribute-or-association) on attributes and assoiciations.
+See also [this article](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attribute-or-association) on attributes and associations.
