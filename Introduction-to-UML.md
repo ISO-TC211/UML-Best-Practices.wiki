@@ -50,8 +50,8 @@ Associations between classes are represented with lines that connect the classes
 * Associations may have **association names**.
 * Associations may also have a given **direction**. This is illustrated with arrows that show the direction the association is navigable.
 * **Each navigable end shall have a role name and multiplicity** (number of possible instances of the connection).
-* Associations with an **open diamond** shows that the class on the diamond side have a collection of individual components from the other end. This is called aggregation.
-* Associations with a **filled diamond** shows that the class on the diamond side own the components from the other end. 
+* Associations with an **open diamond** shows an **aggregation**, where the class on the diamond side have a collection of individual components from the other end. 
+* Associations with a **filled diamond** shows a **composition**, where the class on the diamond side own the components from the other end. 
 * **Inheritance** between classes are represented with lines and an open triangle at the end of the class the inheritance comes from.
 
 ### Notes
