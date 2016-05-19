@@ -15,6 +15,6 @@ All types of associations may be navigable in one or both directions. This is de
 When should one use the different association types? There is no simple answer to this, but take into concideration: 
 > **An aggregation does not really add anything more to the model then a simple association, but it is helpful for illustrating hierarchy.**
 
-> **A compositions add stronger binding into the model, which will have influence on the implementations. Compositions should only be used when you are sure that they will fit in an implmentation.**
+> **A composition add stronger binding into the model, which will have influence on the implementations. Compositions should only be used when you are sure that they will fit in an implmentation.**
 
 Related article on [roles and navigability](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Association-roles-and-navigability).
