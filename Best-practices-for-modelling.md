@@ -20,7 +20,6 @@
 ## Associations
 * [Types of associations](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Association-types)
 * [Roles and navigability](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Association-roles-and-navigability)
-
 * Associations in INSPIRE models: [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 12-13
 
 ***
