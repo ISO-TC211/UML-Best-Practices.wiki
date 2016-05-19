@@ -6,7 +6,7 @@ Association are used to connect classes or data types in the model. UML has thre
 
 ![Association types](https://github.com/ISO-TC211/UML-Best-Practices/raw/master/Illustrations/Example%20class%20diagram.png)
 
-All types of associations may be navigable in one or both directions. This is defined with [direction arrows and roles](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Association-roles-and-navigability).
+All types of associations may be navigable in one or both directions. This is defined with [direction arrows, multiplicity and roles](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Association-roles-and-navigability).
 
 * In a **simple association**, both classes are equal. In the figure above there is a simple association between the classes Person and Car. A person may own none, one or many cars, and a car must have one or many owners. And they are at the same level, none of them is a part of the other. 
 * In an **aggregation** (illustrated with an open diamond), we have a hierarchy where the class on the diamond end is the whole, and the class on the other end is a part. For example, a commitee may be the whole, and persons are parts. But persons may still exist independent of the commitee, they may be part of several commitees, and they may even be part of other classes. If the commitee is removed, the persons will still exist. 
