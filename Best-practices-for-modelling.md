@@ -13,14 +13,14 @@
 * [Class or data type](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Class-or-data-type)
 
 ## Attributes
-* [Connecting attributes to data types](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attributes-and-data-types)
 * [Attribute or Association](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attribute-or-association)
 * [Multiplicity](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#classes)
+* [Connecting attributes to data types](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Attributes-and-data-types)
 
 ## Associations
-* [Types of associations](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#associations)
-* [Roles and navigability](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#associations)
-* [Composition or Aggregation or Association](http://bellekens.com/2010/12/20/uml-composition-vs-aggregation-vs-association/)
+* [Types of associations](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Association-types)
+* [Roles and navigability](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Association-roles-and-navigability)
+
 * Associations in INSPIRE models: [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 12-13
 
 ***
