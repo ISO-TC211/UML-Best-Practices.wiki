@@ -14,7 +14,7 @@ The basic rule to follow is to look at what kind of classifier the characteristi
 
 On the other hand, it the classifier is a data type (even after applying the rules in [this article](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Class-or-data-type)), the values of the data type will follow the main feature wehther it is based on an association or an attribute. And as mentioned above, it will appear very similar to an attribute in GML. Therefore, for characteristics based on data types, prefer to use attributes. 
 
-Also remember that based on the same principles, a simple association to a data type does not make sence, it must be a composition. This is stated in requirement 12 in ISO19103 as well. 
+Also remember that based on the same principles, a simple association to a data type does not make sence, it must be a [composition](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML#associations). This is stated in requirement 12 in ISO19103 as well. 
 
 
 
