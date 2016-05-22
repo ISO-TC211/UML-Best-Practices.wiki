@@ -2,7 +2,7 @@
 ***
 This page is inspired by Geert Bellkeens' blog post [Composition or Aggregation or Association](http://bellekens.com/2010/12/20/uml-composition-vs-aggregation-vs-association/)
 
-Association are used to connect classes or data types in the model. UML has three types of associations: simple association, aggregation and composition. All types of associations may be navigable in one or both directions. This is defined with [direction arrows, multiplicity and roles](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Association-roles-and-navigability).
+Association are used to connect classes or data types in the model. UML has three types of associations in class diagrams (beside [generalization](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Generalization)): simple association, aggregation and composition. All types of associations may be navigable in one or both directions. This is defined with [direction arrows, multiplicity and roles](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Association-roles-and-navigability).
 
 ![Association types](https://github.com/ISO-TC211/UML-Best-Practices/raw/master/Illustrations/Example%20class%20diagram.png)
 
@@ -13,6 +13,6 @@ Association are used to connect classes or data types in the model. UML has thre
 When should one use the different association types? There is no simple answer to this, but take into concideration: 
 > **An aggregation does not really add anything more to the model then a simple association, but it is helpful for illustrating hierarchy.**
 
-> **A composition add stronger binding into the model, which will have influence on the implementations. Compositions should only be used when you are sure that they will fit in an implmentation.**
+> **A composition add stronger binding into the model, which will have influence on the implementations. Compositions should only be used when you are sure that they will fit in an implementation.**
 
 Related article on [roles and navigability](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Association-roles-and-navigability).
