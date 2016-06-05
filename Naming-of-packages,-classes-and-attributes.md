@@ -6,6 +6,8 @@ In older UML editors there were “bugs” that would not allow different packag
 
 However, in some cases there may still be a value in the prefixes - for human readability. But the main rule of thumb is to view namespaces in diagrams instead.
 
+Here's a list of prefixes used in existing ISO/TC211 models: https://github.com/ISO-TC211/HMMG/wiki/Prefixes
+
 ## Rules and recomendations 
 ISO19103 - Conceptual Schema Language - have several rules and recomandations for naming of packages, classes, attributes and roles. The main rule is 
 > **Requirement 16:** The names of UML elements shall be case-insensitive unique within their namespace and not contain white space.
