@@ -13,13 +13,17 @@ The [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practice
 ### ISO 19103
 **General**
 > **Requirement 3**: All normative class models shall contain definitions sufficient for understanding of all classes, attributes, associations, operations and appropriate data type definitions.
+
 **Enumerations and codelists**
 > **Requirement 7**: As the values of enumerated types are concepts, each value shall have a definition for the value.
+
 **Naming and namespaces**
 > **Recommendation 12**: UML elements should use documentation fields to further explain the meanings (semantics) of named elements.
+
 **Documentation of models**
 > **Requirement 19**: Each classifier shall have a definition describing its intended meaning or semantics.
 > **Requirement 20**: Each package, classifier, operation, attribute, association role, association and constraint shall have a textual description in the text near its context diagram.
+
 ### ISO 19109
 **Documentation of an application schema**
 > **/req/uml/documentation**: An application schema shall be documented.
