@@ -7,7 +7,7 @@ Good definitions of model elements are important for human understanding of the 
 
 ## Writing definitions
 The [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) have a good convention for how the information in the note field can be structured (see page 8 in the document):
-According to the convention, the note field can include three main elements:
+According to the convention, the note field can include three main elements (**Text copied from the INSPIRE Tutorial**):
 
 ###The natural language name (mandatory)
 * introduced by the tag "-- Name --"
