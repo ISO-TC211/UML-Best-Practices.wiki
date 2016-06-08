@@ -38,6 +38,7 @@ address component
 **-- Definition --**
 
 Identifier or geographic name of a specific geographic area, location, or other spatial object which defines the scope of an address.
+
 DEFINITION Geographic name: A proper noun applied to a real world entity.
 
 **-- Description --**
