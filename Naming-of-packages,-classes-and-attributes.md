@@ -69,5 +69,5 @@ Example: "Committee"@en
 
 ## Real world name versus UML names
 Even though names of model elements shall be "precise and understandable technical names for classifiers", the fact that they shall not contain spaces and special characters often forces them to be different from real world names. For example, a transport link class will be "TransportLink", and functional road class will be "FunctionalRoadClass". For human readability, it may be good to have a real world name as an alias in addition. 
-> There are no rules or recomendations in the ISO19100 standards for the use of aliases. In Enterprise Architect, the fielad "alias" in Classes, attributes and associations may be used for this purpose. If there is a need for several alias, a tagged value may be applied (for instance a tagged value named "alias"). 
+> There are no rules or recomendations in the ISO19100 standards for the use of aliases. In Enterprise Architect, the field "alias" in Classes, attributes and associations may be used for this purpose. If there is a need for several alias, a tagged value may be applied (for instance a tagged value named "alias"). 
 
