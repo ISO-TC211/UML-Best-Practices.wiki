@@ -2,7 +2,7 @@
 
 ***
 
-Good definitions of model elements are important for human understanding of the models. In UML, definitions are written in the Notes field, and possibly also in tagged values. [ISO19103 - Conceptual Schema Language](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Definitions/_edit#iso-19103) and [ISO19109 - Rules for Application Schemas](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Definitions/_edit#iso-19109) have several rules and recomendations for definitions of packages, classes, attributes and roles. Basically, they all tell you that you should 
+Good definitions of model elements are important for human understanding of the models. In UML, definitions are written in the Notes field, and possibly also in tagged values. [ISO19103 - Conceptual Schema Language](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Definitions/#iso-19103) and [ISO19109 - Rules for Application Schemas](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Definitions/#iso-19109) have several rules and recomendations for definitions of packages, classes, attributes and roles. Basically, they all tell you that you should 
 > **write definitions for all model elements**
 
 ## Writing definitions
