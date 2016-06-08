@@ -30,9 +30,11 @@ The [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practice
 > The textual definition of each CLASS, ATTRIBUTE, ASSOCIATION ROLE,
 > OPERATION and CONSTRAINT should be recorded using the primary
 > documentation facility provided by the tool if this information can be exported.
+
 > Secondary descriptions and informative notes for each PACKAGE, CLASS,
 > ATTRIBUTE, ASSOCIATION ROLE, OPERATION and CONSTRAINT may be
 > recorded using a TAGGED VALUE with the name “description”.
+
 > If a CLASS or other UML component is an implementation of a model element
 > defined in a feature catalogue, the reference to the catalogue shall be
 > documented in a TAGGED VALUE with the name “catalogue-entry”.
