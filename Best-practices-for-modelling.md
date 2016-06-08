@@ -4,6 +4,7 @@
 ## General
 * [Level of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)
 * [Names of packages, classes and attributes](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Naming-of-packages,-classes-and-attributes)
+* [Definitions](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Definitions)
 * [Versions of models] (https://github.com/ISO-TC211/UML-Best-Practices/wiki/Model-versions)
 
 ## Classes
