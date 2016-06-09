@@ -2,7 +2,7 @@
 
 ***
 
---- what tagged values is ---
+--- what tagged values are ---
 
 ### From 19103
 Stereotypes and tagged values extend existing UML model elements to adapt them for different purposes. In earlier versions of UML stereotypes and tagged values could be attached to every UML element in a flexible way, but in UML 2 they are defined and used within a profile. Stereotypes are specific metaclasses and tagged values are in this respect metaattributes
@@ -14,19 +14,37 @@ Tagged values are defined as attributes for the stereotypes, for instance attrib
 
 Recommendation 4. The value of the tagged value “codeList” should be a persistent URI identifying the code list.
 
---- tagged values from iso/tc211-standards ---
-19109
+## Tagged values from iso/tc211-standards
+
+### From 19103
+
+| Stereotype|    Tagged value    |  Description |
+|:----------|:-------------|:--------|
+|CodeList|codeList|A persistent URI references the actual external code list|
+
+### From 19109
+
 | Stereotype|    Tagged value    |  Description |
 |:----------|:-------------|:--------|
 |ApplicationSchema|version|The application schema version|
 |ApplicationSchema|description|Secondary descriptions and informative notes|
-|ApplicationSchema|catalogue-entry|Rthe reference to a catalogue|
-|ApplicationSchema|language|The primary language used for names and definitions in the application schema|
+|ApplicationSchema|catalogue-entry|The reference to a catalogue|
+|ApplicationSchema|language|The primary language used for names and definitions in the application schema. Shall use a value taken from IETF RFC 5646.|
 |ApplicationSchema|designation|The name of the package in an alternative language to the primary language. Shall be formatted according to the pattern:"{Name}"@{language}|
-|ApplicationSchema|definition||
 |FeatureType|designation|The name of the feature type or property type in an alternative language to the primary language. Shall be formatted according to the pattern:"{Name}"@{language}|
 |FeatureType|description|Secondary descriptions and informative notes|
 |FeatureType|definition|Textual definition in an alternative language to the primary language|
 
-19136
+### From 19136 (Annex E)
+
+| Stereotype|    Tagged value    |  Description |
+|:----------|:-------------|:--------|
+|ApplicationSchema|targetNamespace|The target namespace URI|
+|ApplicationSchema|xmlns|The xml namespace abbreviation|
+|ApplicationSchema|gmlProfileSchema|associated GML profile|
+|ApplicationSchema|xsdDocument|XML Schema document, used if a package shall be mapped to its own XML Schema document|
+|FeatureType, dataType, CodeList, enumeration, Union|sequenceNumber|Support the consistent ordering of the properties from the UML model in the conversion to XML Schema|
+
+
+
 Other?
