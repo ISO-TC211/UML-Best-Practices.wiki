@@ -40,20 +40,21 @@ Recommendation 4. The value of the tagged value “codeList” should be a persi
 |UML model element|Tagged value|Description|
 |:----------|:-------------|:--------|
 |Package|documentation|Definition ("Notes" field in EA)|
-|Package|xsdDocument|XML Schema document, used if a package shall be mapped to its own XML Schema document|
-|Package|targetNamespace (only stereotype ApplicationSchema)|The target namespace URI|
-|Package|xmlns (only stereotype ApplicationSchema)|The xml namespace abbreviation|
-|Package|version (only stereotype ApplicationSchema)||
-|Package|gmlProfileSchema (only stereotype ApplicationSchema)|Associated GML profile|
+|Package|xsdDocument|XML Schema document, used if a package shall be mapped to its own XML Schema document. Mandatory for packages with stereotype _ApplicationSchema_|
+|Package|targetNamespace (only stereotype _ApplicationSchema_)|The target namespace URI|
+|Package|xmlns (only stereotype _ApplicationSchema_)|The xml namespace abbreviation|
+|Package|version (only stereotype _ApplicationSchema_)||
+|Package|gmlProfileSchema (only stereotype ApplicationSchema)|Possibly associated GML profile|
 |Class|documentation|Definition ("Notes" field in EA)|
-|Class|noPropertyType||
-|Class|byValuePropertyType||
-|Class|isCollection||
-|Class|asDictionary (only stereotype CodeList)||
-|Class|xmlSchemaType (only stereotype Type)||
+|Class|noPropertyType|Set to "true" if a named complex type shall not be created|
+|Class|byValuePropertyType|A named complex type shall be created for these classes (carrying the name of the class with a
+“PropertyByValueType” suffix), if the class carries a tagged value "byValuePropertyType" with the value "true".|
+|Class|isCollection|If the class has a single association which is an aggregation or composition of a target class, the association role is converted to a property element, and the class carries a tagged value "isCollection" with the value "true", the attribute group gml:AggregationAttributeGroup is added to the complex type of the feature type.|
+|Class|asDictionary (only stereotype _CodeList_)|If the class carries a tagged value "asDictionary" with the value "true",  a gml:Dictionary shall be used to represent a code list.|
+|Class|xmlSchemaType (only stereotype _Type_)|The XML Schema typename corresponding to the data type|
 |Attribute and Association end|documentation|Definition ("Notes" field in EA)|
 |Attribute and Association end|sequenceNumber|Support the consistent ordering of the properties from the UML model in the conversion to XML Schema|
-|Attribute and Association end|inlineOrByReference||
-|Attribute and Association end|isMetadata||
+|Attribute and Association end|inlineOrByReference|For feature and object types the representation may be restricted to inline or by-reference using a tagged value "inlineOrByReference" with the values "inline" or "byReference" respectively. If the tagged value is missing or its value is "inlineOrByReference" the default encoding shall be used.|
+|Attribute and Association end|isMetadata|Set to "true" if an attribute or association role is a metadata property|
 
 Other?
