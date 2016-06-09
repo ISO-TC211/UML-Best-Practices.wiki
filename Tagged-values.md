@@ -47,8 +47,7 @@ Recommendation 4. The value of the tagged value “codeList” should be a persi
 |Package|gmlProfileSchema (only stereotype ApplicationSchema)|Possibly associated GML profile|
 |Class|documentation|Definition ("Notes" field in EA)|
 |Class|noPropertyType|Set to "true" if a named complex type shall not be created|
-|Class|byValuePropertyType|A named complex type shall be created for these classes (carrying the name of the class with a
-“PropertyByValueType” suffix), if the class carries a tagged value "byValuePropertyType" with the value "true".|
+|Class|byValuePropertyType|A named complex type shall be created for these classes (carrying the name of the class with a "PropertyByValueType" suffix), if the class carries a tagged value "byValuePropertyType" with the value "true".|
 |Class|isCollection|If the class has a single association which is an aggregation or composition of a target class, the association role is converted to a property element, and the class carries a tagged value "isCollection" with the value "true", the attribute group gml:AggregationAttributeGroup is added to the complex type of the feature type.|
 |Class|asDictionary (only stereotype _CodeList_)|If the class carries a tagged value "asDictionary" with the value "true",  a gml:Dictionary shall be used to represent a code list.|
 |Class|xmlSchemaType (only stereotype _Type_)|The XML Schema typename corresponding to the data type|
