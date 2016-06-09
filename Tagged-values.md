@@ -2,3 +2,10 @@
 
 ***
 
+--- what tagged values is ---
+
+--- tagged values from iso/tc211-standards ---
+19103
+19109
+19136
+Other?
