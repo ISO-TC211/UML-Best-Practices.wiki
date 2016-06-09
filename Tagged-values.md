@@ -16,5 +16,17 @@ Recommendation 4. The value of the tagged value “codeList” should be a persi
 
 --- tagged values from iso/tc211-standards ---
 19109
+| Stereotype|    Tagged value    |  Description |
+|:----------|:-------------|:--------|
+|ApplicationSchema|version|The application schema version|
+|ApplicationSchema|description|Secondary descriptions and informative notes|
+|ApplicationSchema|catalogue-entry|Rthe reference to a catalogue|
+|ApplicationSchema|language|The primary language used for names and definitions in the application schema|
+|ApplicationSchema|designation|The name of the package in an alternative language to the primary language. Shall be formatted according to the pattern:"{Name}"@{language}|
+|ApplicationSchema|definition||
+|FeatureType|designation|The name of the feature type or property type in an alternative language to the primary language. Shall be formatted according to the pattern:"{Name}"@{language}|
+|FeatureType|description|Secondary descriptions and informative notes|
+|FeatureType|definition|Textual definition in an alternative language to the primary language|
+
 19136
 Other?
