@@ -37,14 +37,23 @@ Recommendation 4. The value of the tagged value “codeList” should be a persi
 
 ### From 19136 (Annex E)
 
-| Stereotype|    Tagged value    |  Description |
+|UML model element|Tagged value|Description|
 |:----------|:-------------|:--------|
-|ApplicationSchema|targetNamespace|The target namespace URI|
-|ApplicationSchema|xmlns|The xml namespace abbreviation|
-|ApplicationSchema|gmlProfileSchema|associated GML profile|
-|ApplicationSchema|xsdDocument|XML Schema document, used if a package shall be mapped to its own XML Schema document|
-|FeatureType, dataType, CodeList, enumeration, Union|sequenceNumber|Support the consistent ordering of the properties from the UML model in the conversion to XML Schema|
-
-
+|Package|documentation|Definition ("Notes" field in EA)|
+|Package|xsdDocument|XML Schema document, used if a package shall be mapped to its own XML Schema document|
+|Package|targetNamespace (only stereotype ApplicationSchema)|The target namespace URI|
+|Package|xmlns (only stereotype ApplicationSchema)|The xml namespace abbreviation|
+|Package|version (only stereotype ApplicationSchema)||
+|Package|gmlProfileSchema (only stereotype ApplicationSchema)|Associated GML profile|
+|Class|documentation|Definition ("Notes" field in EA)|
+|Class|noPropertyType||
+|Class|byValuePropertyType||
+|Class|isCollection||
+|Class|asDictionary (only stereotype CodeList)||
+|Class|xmlSchemaType (only stereotype Type)||
+|Attribute and Association end|documentation|Definition ("Notes" field in EA)|
+|Attribute and Association end|sequenceNumber|Support the consistent ordering of the properties from the UML model in the conversion to XML Schema|
+|Attribute and Association end|inlineOrByReference||
+|Attribute and Association end|isMetadata||
 
 Other?
