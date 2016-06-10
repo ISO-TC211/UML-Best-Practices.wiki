@@ -13,6 +13,14 @@ VBScript is a subset of Visual Basic [[Wikipedia](https://en.wikipedia.org/wiki/
 Through scripts in EA, the internals of EA models can be accessed. E.g. the author of an class can be changed, a list of the elements in a package can be retrieved or tagged values can be added to elements fulfulling certain criteria. All the objects, methods, operators, etc. available in JScript, VBScript and JavaScript are of course also available in scripts in EA. This includes e.g. array handling, regular expressions and file processing.
 
 # Tips & tricks
+## Script names
+Suggested naming conventions for scripts (prefixes):
+* CHG: scripts that change the model
+* DOC scripts that produce documentation of the model
+* INFO scripts that show information about the eap-file or related stuff
+* VAL scripts that validate models
+* scripts that start with an underscore should not/cannot be run directly
+
 ## Reading and writing files
 When using VBScript or JScript, files can be read and written through [`FileSystemObject`](https://msdn.microsoft.com/en-us/library/6kxy1a51%28v=vs.84%29.aspx). An object is created as follows:
 
