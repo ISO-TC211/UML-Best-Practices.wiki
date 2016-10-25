@@ -42,44 +42,23 @@ In Enterprise Architect, "the primary documentation facility provided by the too
 * shall not start with "An address component is …"
 * shall end with a full stop (".")
 
-Example: 
+### Example: 
 _Identifier or geographic name of a specific geographic area, location, or other spatial object which defines the scope of an address._
 
-## Definitions in INSPIRE
-The [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) have a convention for how the information in the note field can be structured (see page 8 in the document). According to the convention, the note field can include three main elements (**Text copied from the INSPIRE Tutorial**). This convention does not completely follow the rules from ISO 19103 and ISO 19109, but it can be modified to do so:
+## Secondary descriptions - tagged value "description"
 
-###The natural language name (mandatory)
-> This part should rather go into the tagged value "description", according to _ISO19109 /req/uml/documentation_
-* introduced by the tag "-- Name --"
-* given in lower case
+Secondary descriptions may be written in the tagged value "description" this can be for instance:
 
-###The definition (mandatory)
-* introduced by the tag "-- Definition --" 
-* as concise as possible and not contain examples or further explanations (these shall go into the description)
-* shall not start with "An address component is …"
-* shall end with a full stop (".")
-* If the definition uses another term that needs to be defined, this additional definition shall be included using the keyword DEFINITION (all upper case).
+### The natural language name
+#### Example: 
+_address component_
 
-###The description (optional)
-> This part should rather go into the tagged value "description", according to _ISO19109 /req/uml/documentation_
-* introduced by the tag "-- Description --"
-* is optional. If there is not further description, do not include the -- Description -- tag.
- The source reference of the definition can be included using the keyword SOURCE, after which a short name of the Source shall be included. The full reference shall be included in the INSPIRE data specification.
-* Additional explanations in the descriptions shall be introduced by the keyword NOTE (all upper case). If there is more than one note, the notes shall be numbered: NOTE 1, NOTE 2, etc.
-* Examples shall be introduced by the keyword EXAMPLE (all upper case). If there is more than one example, the examples shall be numbered: EXAMPLE 1, EXAMPLE 2, etc.
+### A complementary description 
+* The source reference of the definition can be included using the keyword SOURCE, after which a short name of the Source shall be included. 
+* Additional explanations in the descriptions can be introduced by the keyword NOTE (all upper case). If there is more than one note, the notes should be numbered: NOTE 1, NOTE 2, etc.
+* Examples can be introduced by the keyword EXAMPLE (all upper case). If there is more than one example, the examples should be numbered: EXAMPLE 1, EXAMPLE 2, etc.
 
-###Example
-
-The following (partly fictional) example for the spatial object type “AddressComponent” shows how the convention should be applied:
-
-**-- Name --**
-address component
-
-**-- Definition --**
-Identifier or geographic name of a specific geographic area, location, or other spatial object which defines the scope of an address.
-DEFINITION Geographic name: A proper noun applied to a real world entity.
-
-**-- Description --**
+#### Example:
 SOURCE [UPU-S21]
 
 NOTE 1 Four different subclasses of address components are defined:
@@ -92,4 +71,10 @@ In order to construct an address, these subclasses are often structured hierarch
 NOTE 2 It is the combination of the address locator and the address components, which makes a specific address spatial object readable and unambiguous for the human user.
 
 EXAMPLE The combination of the locator "13" and the address components "Calle Mayor" (thoroughfare name), "Cortijo del Marqués" (address area name), "41037" (postal descriptor), "Écija", "Sevilla" and "España" (administrative unit names) makes this specific address.
+
+
+## For information: Definitions in INSPIRE
+The [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) have a convention for how the information in the note field can be structured (see page 8 in the document). According to the convention, the note field can include three main elements: Natural name, definition and description 
+> _This convention does not completely follow the rules from ISO 19103 and ISO 19109, but it can be modified to do so by moving the natural name and description to the tagged value "description"_
+
 
