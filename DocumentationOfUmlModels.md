@@ -9,7 +9,7 @@ Automatic generation of documentation of UML models would also be useful for UML
 
 The documentation of the tools is available at [Automatic generation of documentation from UML models](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/DocumentationOfUMLModels/Automatic%20generation%20of%20documentation%20from%20UML%20models.docx)
 
-Documentation template for Enterprise Architext is available at [EA-template](https://github.com/ISO-TC211/UML-Best-Practices/raw/master/DocumentationOfUMLModels/EA-template/ISOTC11_EA_report_template.zip)
+Documentation template for Enterprise Architect is available at [EA-template](https://github.com/ISO-TC211/UML-Best-Practices/raw/master/DocumentationOfUMLModels/EA-template/ISOTC11_EA_report_template.zip)
 
 Shape Change configuration and test UML model is available at [ShapeChange](https://github.com/ISO-TC211/UML-Best-Practices/tree/master/DocumentationOfUMLModels/ShapeChange)
 
