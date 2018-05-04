@@ -63,7 +63,7 @@ Each model module that will be implemented as a separate XML namespace must be i
 |xsdDocument|ISO19115-3/cit/1.0/cit.xsd|Path fragment and file name for generated XML schema. This file path will be appended on the location where the schema generation process is executed. See discussion below.|
 |xsdEncodingRule|iso19139_2007|Identifier for the UML to XML transformation rule set. Currently this should always have the value iso19139_2007.|
 
-![Figure 1. Enterprise Architect dialog for assigning tag values.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure1.png)
+![Figure 1. Enterprise Architect dialog for assigning tag values.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure1.png)  
 _Figure 1. Enterprise Architect dialog for assigning tag values._
 
 The application schema package must contain one or more child packages, each of which will be implemented in a separate xml schema file. These may have the stereotype \<\<Leaf>> assigned for clarity, but this is not a requirement.
