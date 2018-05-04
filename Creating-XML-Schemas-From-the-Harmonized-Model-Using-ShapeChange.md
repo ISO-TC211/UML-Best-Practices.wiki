@@ -153,7 +153,7 @@ There is a targetParameter 'outputDirectory' that is supposed to be used to cons
 
 To work around this behavior, comment out the outputDirectory targetParamter, and run ShapeChange from a directory that contains the subdirectory structure matching the ISO xml directory structure described above.  
 
-###Setting up directories for output schema
+### Setting up directories for output schema
 The schemas produced by ShapeChange need to be distributed into the directory structure described in the Organization of schema files section (above). ShapeChange will not create the directories for you, so the entire standards.iso.org/iso/191nn directory structure needs to be in place in the target output directory, which will be a child of the working directory from which the ShapeChange command is run. This can be set up by copying the contents of …GitHub\ISOTC211\XML\standards.iso.org\iso and deleting all the xsd files recursively. Existing schema files will be overwritten, but removing the existing ones makes it easier to see that new ones have been generated.
 The import statements in the schema are generated correctly by including a 'standardNamespaces.xml' file in the ShapeChange configuration:
 	\<xi:include href="[path]/StandardNamespaces.xml"/>
