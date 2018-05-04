@@ -2,7 +2,7 @@
 In order to utilize ISO TC211 UML models in practical applications, they must be implemented in a representation that can be serialized and transmitted between information processing agents.  Most current implementations are using XML as the serialization scheme, with XML schema documents used to define the structure of interchange documents. In order to automatically produce schema implementing the conceptual models, a software process is needed to generate XML schema from the UML models. The process described here was used for several recent standards.
 
 ## Software Requirements
-This section provides a high level overview; for details see the HMMG wiki.
+This section provides a high level overview; for details see the [Harmonized Model Management Group wiki](https://github.com/ISO-TC211/HMMG).
 
 [Enterprise Architect](http://www.sparxsystems.com.au/):  A commercial software package used to create, update and manage the ISO TC211 Harmonized UML Model. Descriptions here are based on version 12.1.1230; as of 2017-07 the current version of Enterprise Architect is 13.5, but procedures here have not been tested with new versions.
 
