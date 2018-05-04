@@ -12,10 +12,10 @@ This section provides a high level overview; for details see the [Harmonized Mod
 
 [ShapeChange](http://shapechange.net/): An open source software package from Interactive Instruments GmbH software that implements the UML to XML transformation to generate XML schema for model implementation.
 
-Solid Ground: A software extensions for EA originated by CSIRO that is very useful for testing UML models before running ShapeChange. The software is no longer maintained by CSIRO. A copy of the installer for Windows (Solid_Ground_Setup.msi) is in the  [TC211/XML/MaintenanceTools/SolidGround/](https://github.com/ISO-TC211/XML/tree/master/MaintenanceTools) repository.  Some documentation is available in a file in that repository.
+Solid Ground: A software extensions for EA originated by CSIRO that is very useful for testing UML models before running ShapeChange. The software is no longer maintained by CSIRO. A copy of the installer for Windows (Solid_Ground_Setup.msi) is in the  [XML Maintenance Group](https://github.com/ISO-TC211/XML/tree/master/MaintenanceTools) repository.  Some documentation is available in a file in that repository.
 
 ## Model Setup
-In order to generate XML schema for TC211, a [specific UML profile](http://shapechange.net/app-schemas/uml-profile/) must be followed in constructing the UML model. The online ShapeChange documentation is recommended if you have any questions. A few key stereotypes and tags are described here.
+In order to generate XML schema for TC211, a specific [UML profile](http://shapechange.net/app-schemas/uml-profile/) must be followed in constructing the UML model. The online ShapeChange documentation is recommended if you have any questions. A few key stereotypes and tags are described here.
 <table cellspacing="0" cellpadding="0">
  <tr>
   <td valign="top"><p>Stereotype</p></td>
