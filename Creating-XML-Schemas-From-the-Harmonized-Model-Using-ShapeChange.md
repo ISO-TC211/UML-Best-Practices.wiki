@@ -99,16 +99,87 @@ To check, right click on root of package in Enterprise Architect, select 'Packag
 ![Figure 3. File properties from Enterprise Architect.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure3.png)  
 _Figure 3. File properties from Enterprise Architect._
 
+If checking out the packages from EA fails, you may need to resort to subversion command line functions. In the command line interface (from a Windows com window), navigate to the directory where subversion is installed (unless you have put that in your PATH environmental variable), e.g.  
+\>cd 'C:\Program Files (x86)\Subversion\bin'
+
+Run
+
+\>svn update "C:\Workspace\Metadata\iso\isotc211\implementation-XML\implementation-XML.xml"  
+
+If this is your first checkout, you will be asked for your username and password to access the TC211 repository. The software should remember this for future access.  If a repository is locked and shouldn't be, usually due to some sort of svn operation failure or Windows crash by one of the users, you might need to unlock. E.g.:
+
+\>svn unlock  "C:\Workspace\Metadata\iso\isotc211\implementation-XML\iso-19103\trunk\ISO 19103 2005 XML.xml"
+
+'Package control/Check out' and Check-in should work now.
+
+### SolidGround operations.
+With the model loaded in EA, and the SolidGround extension working, you can now do some checking on the model to look for problems that can interfere with generating XML. Right click on a package in the EA table of contents, at the top of the context menu select:  
+'Extensions/Solid Ground/Standards Conformance' 
+
 ![Figure 4. Stacked context menus to access SolidGround functions.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure4.png)  
 _Figure 4. Stacked context menus to access SolidGround functions._
 
+Select the package you wish to check, and select 'Run Conformance Tests'. Run the conformance test on all the packages you will be using to make the XML schema. In the resulting reports, you generally don't have to worry about warnings, but they often flag things that should be changed.  Errors need to be fixed, ShapeChange gags when it runs into one of these (for the most part…you might be lucky…)
+
+The Standards Conformance context menu has some other useful options:
+
 ![Figure 5. Caption.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure5.png)  
-_Figure 5. Caption._
+_Figure 5. Context menu for conformance tests._
 
-![Figure 6. Caption.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure6.png)  
-_Figure 6. Caption._
+'Generate Package Dependency Diagram' Adds a dependency diagram in the package
+'Run Conformance Tests'—looks for tag, links etc.  
+'Verify Package Dependencies' makes sure all referenced packages are in the model you're using.  
+'Assign Sequence Numbers' will assign sequence numbers to attributes and associations that determine the order in the generated XML schema. These are required by ShapeChange, but you have to make sure the order is correct.  Attributes in a class will be ordered as they appear in the UML, but the ordering of associations is not obvious from the diagrams. The sequence numbers show up as tags on the attributes inside the classes, or on the associations, accessed through the EA property dialogs.
 
-![Figure 7. Caption.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure7.png)  
-_Figure 7. Caption._
+## Running ShapeChange
+According to the ShapeChange documentation, EA compatibility was developed on EA versions 7.0 and 7.1, and runs unchanged for later versions. ShapeChange has been used with EA up to version 12.0. Note: The Norwegian company Arktiektum has developed an EA extension for ShapeChange; this has not been tested for this tutorial, but might be useful. See https://kartverket.no/globalassets/standard/programmer-og-verktoy/shapechange_setup_2_0.zip
+
+Run test.bat in ShapeChange installation directory to verify that the software is working correctly.
+
+One common problem is getting ‘Exception in thread "main" java.lang.UnsatisfiedLinkError: no SSJavaCOM in java.library.path’ error. This general indicates compatibility problem with 32 bit software running on a 64 bit machine. From http://shapechange.net/app-schemas/ea/:  'To process Enterprise Architect models with ShapeChange, copy the file SSJavaCom.dll located in <EA installation folder>/Java API to <Windows folder>/System32 (on a 32-bit machine) or to <Windows folder>/SysWOW64 (on a 64-bit machine). On the 64-bit machine use the java.exe in the <Windows folder>/SysWOW64 folder since Enterprise Architect is a 32-bit application.'
+The bottom line is that ShapeChage must run on a 32 bit version of java.exe, and the SSJavaCom.dll has to be in the class path; I put it in both Windows/System32 and Windows/SysWOW64. ShapeChange is executed from the command line, and if the default Java path does not point to a 32 bit JVM, then the command to execute shape change has to include a full path to a 32 bit Java.exe installation:
+>[full path to 32 bit java.exe] –jar [shape change jar location] -Dfile.encoding=UTF-8  –c [configuration file location]
+The italicized strings in brackets will need to be determined by your configuration. I generally set up the command with full paths for all files so I don't have to worry about the current working directory when I run it.
+The configuration file sets up the paths to locate the Enterprise Architect project containing the UML model with properly constructed and tagged packages to generate xml schema from UML.
+
+### Getting the ShapeChange configuration file ready
+The ShapeChange configuration file gives you great control over details of the conversion from UML to XSD.  A few settings are critical:
+In the <input> section of the configuration:
+Input file name:
+<parameter name="inputFile"	value= "path to your  Enterprise Architect project file with the TC211 model"/>
+ShapeChange uses a regular expression to identify the application schema that will be processed. Only packages with the stereotype "Application Schema" and a namespace tag with value matching this regEx will be processed. In the configuration file the regex is specified by the appSchemaNamespaceRegex parameter. The regular expression shown here works for ISO namespaces with three letter abbrerviations:
+<parameter name="appSchemaNamespaceRegex" value="^http://standards.iso.org/iso/19115/-3/[a-z,0-9]{3}/\d.\d"/>
+There is a targetParameter 'outputDirectory' that is supposed to be used to construct the output directory path for schema produced by ShapeChange but the behavior is apparently not what is expected. If an outputDirectory value is specified, the output will be located in the working directory where the command is run, creating a new subdirectory 'INPUT', and the output schema locations are the xsdDocument path appended after 'INPUT'. If no outputDirectory is specified, the output schema locations are the xsdDocument path appended to the working directory in which ShapeChange is run.
+To work around this behavior, comment out the outputDirectory targetParamter, and run ShapeChange from a directory that contains the subdirectory structure matching the ISO xml directory structure described above.  
+Setting up directories for output schema
+The schemas produced by ShapeChange need to be distributed into the directory structure described in the Organization of schema files section (above). ShapeChange will not create the directories for you, so the entire standards.iso.org/iso/191nn directory structure needs to be in place in the target output directory, which will be a child of the working directory from which the ShapeChange command is run. This can be set up by copying the contents of …GitHub\ISOTC211\XML\standards.iso.org\iso and deleting all the xsd files recursively. Existing schema files will be overwritten, but removing the existing ones makes it easier to see that new ones have been generated.
+The import statements in the schema are generated correctly by including a 'standardNamespaces.xml' file in the ShapeChange configuration:
+	<xi:include href="[path]/StandardNamespaces.xml"/>
+The full path should be included.  The contents of this file looks like:
+<xmlNamespaces xmlns="http://www.interactive-instruments.de/ShapeChange/Configuration/1.1">
+<xmlNamespace nsabr="cat" ns="http://www.isotc211.org/2014/cat/1.0" location="../../../ISO19115-3/cat/1.0/cat.xsd"/>
+<xmlNamespace nsabr="cit" ns="http://www.isotc211.org/2014/cit/1.0" location="../../../ISO19115-3/cit/1.0/cit.xsd"/>
+
+… for all namespaces.
+These relative paths work because of the standardized directory structure. Although the '../../../' pattern is not necessary for imports from the same ISO model, it works for internal imports as well as imports from other models. Using the same pattern for the relative paths makes maintenance easier.
+
+## Post processing
+There are several problems in the output generated by ShapeChange (these might be fixed in newer versions).
+Issue 1.
+Abstract classes have ':' prefix in generated XML
+
+![Figure 6. Buggy implementation for abstract element name.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure6.png)  
+_Figure 6. Buggy implementation for abstract element name._
+
+This is easily fixed by a global search and replace 'name=":Abstract' with 'name="Abstract'.  I use Notepad++ search and replace in files to do it all at once.
+Issue 2
+Include statements in the schema use the paths from the schemaLocation tagged value, not the correct relative path for how they're actually loaded in the directory structure.  The import paths are constructed correctly from the schemaLocations.xml file, but include paths are not.  These must be manually adjusted by going through all schema and removing the path part.
+
+![Figure 7. Example of incorrect schema location path for an included schema.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure7.png)  
+_Figure 7. Example of incorrect schema location path for an included schema._
+
+In the example above, the include should be
+\<include schemaLocation="catalogues.xsd"/>
+
 
 
