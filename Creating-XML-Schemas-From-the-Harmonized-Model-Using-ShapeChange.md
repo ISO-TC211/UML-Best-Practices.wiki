@@ -1,3 +1,4 @@
+
 In order to utilize ISO TC211 UML models in practical applications, they must be implemented in a representation that can be serialized and transmitted between information processing agents.  Most current implementations are using XML as the serialization scheme, with XML schema documents used to define the structure of interchange documents. In order to automatically produce schema implementing the conceptual models, a software process is needed to generate XML schema from the UML models. The process described here was used for several recent standards.
 
 ## Software Requirements
@@ -41,7 +42,7 @@ In order to generate XML schema for TC211, a [specific UML profile](http://shape
   </td>
  </tr>
 </table>  
-Each model module that will be implemented as a separate XML namespace must be in a separate UML package with the stereotype <<Application Schema>>.  The application schema package must have tags as shown in Table 1 and Figure 1.
+Each model module that will be implemented as a separate XML namespace must be in a separate UML package with the stereotype \<\<Application Schema>>.  The application schema package must have tags as shown in Table 1 and Figure 1.
 
 
 
@@ -52,3 +53,5 @@ Each model module that will be implemented as a separate XML namespace must be i
 |xmlns|cit|Three letter abbreviation, unique within scope of TC211, that will be used to prefix element names in the xml schema|
 |xsdDocument|ISO19115-3/cit/1.0/cit.xsd|Path fragment and file name for generated XML schema. This file path will be appended on the location where the schema generation process is executed. See discussion below.|
 |xsdEncodingRule|iso19139_2007|Identifier for the UML to XML transformation rule set. Currently this should always have the value iso19139_2007.|
+
+The application schema package must contain one or more child packages, each of which will be implemented in a separate xml schema file. These may have the stereotype \<\<Leaf>> assigned for clarity, but this is not a requirement. One XML schema file will be created at the application schema level, the name of which is specified by the xsdDocument tag on that package (cit.xsd in Figure 1). This schema will \<xsd:include> the schema files generated from sub packages within the application schema package.  If you want to have separate schema files (recommended), the packages within the application schema package require an xsdDocument and xsdEncodingRule tags. Note that the xsdDocument path should match the document path for the root xsd so the \<xsd:include> paths are simple (see Post Processing section below).  
