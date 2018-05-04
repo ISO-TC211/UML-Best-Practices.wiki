@@ -83,3 +83,16 @@ _Figure 2. Folder naming for the ISO TC211 XML schema directories._
 ![Figure 3. File properties from Enterprise Architect.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure3.png)  
 _Figure 3. File properties from Enterprise Architect._
 
+![Figure 4. Stacked context menus to access SolidGround functions.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure4.png)  
+_Figure 4. Stacked context menus to access SolidGround functions._
+
+![Figure 5. Caption.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure5.png)  
+_Figure 5. Caption._
+
+![Figure 6. Caption.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure6.png)  
+_Figure 6. Caption._
+
+![Figure 7. Caption.](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ImplementationFigures/Figure7.png)  
+_Figure 7. Caption._
+
+
