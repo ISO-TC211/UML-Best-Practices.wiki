@@ -42,3 +42,11 @@ In order to generate XML schema for TC211, a [specific UML profile](http://shape
  </tr>
 </table>  
 Each model module that will be implemented as a separate XML namespace must be in a separate UML package with the stereotype <<Application Schema>>.  The application schema package must have tags as shown in Table 1 and Figure 1.
+
+|Tag|Example Value|Notes|
+|:-- |:--| :--|
+|targetNamespace|http://standards.iso.org/iso/19115/-3/cit/2.0|The namespace URI that will be declared in the XML schema|
+|version|1.0||
+|xmlns|cit|Three letter abbreviation, unique within scope of TC211, that will be used to prefix element names in the xml schema|
+|xsdDocument|ISO19115-3/cit/1.0/cit.xsd|Path fragment and file name for generated XML schema. This file path will be appended on the location where the schema generation process is executed. See discussion below.|
+|xsdEncodingRule|iso19139_2007|Identifier for the UML to XML transformation rule set. Currently this should always have the value iso19139_2007.|
