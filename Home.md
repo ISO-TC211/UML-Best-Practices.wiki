@@ -27,5 +27,6 @@ See also related wikis for [ISO/TC211 XMG](https://github.com/ISO-TC211/XML/wiki
 * Scripts in Enterprise Architect - [Sample scripts](https://github.com/ISO-TC211/UML-Best-Practices/tree/master/Scripts)
 * [Model searches in Enterprise Architect](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Model-searches-in-Enterprise-Architect)
 * [ShapeChange plugin](http://kartverket.no/standarder/sosi/programmer-og-verktoy/)
+* [Creating XML Schemas From the Harmonized Model Using ShapeChange](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Creating-XML-Schemas-From-the-Harmonized-Model-Using-ShapeChange)
 
 ***
