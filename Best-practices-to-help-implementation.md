@@ -11,3 +11,4 @@ This page describes important modelling issues that will influence how models ca
 
 * Implementing and maintaining [code lists](https://github.com/ISO-TC211/UML-Best-Practices/wiki/code-lists)
 
+* [Creating XML Schemas from the Harmonized Model using ShapeChange](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Creating-XML-Schemas-From-the-Harmonized-Model-Using-ShapeChange)
