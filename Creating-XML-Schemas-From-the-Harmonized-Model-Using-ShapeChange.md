@@ -53,7 +53,7 @@ In order to generate XML schema for TC211, a specific [UML profile](http://shape
   </td>
  </tr>
 </table>  
-Each model module that will be implemented as a separate XML namespace must be in a separate UML package with the stereotype &lt;&lt;Application Schema>>`.  The application schema package must have tags as shown in Table 1 and Figure 1.
+Each model module that will be implemented as a separate XML namespace must be in a separate UML package with the stereotype &lt;&lt;Application Schema>>.  The application schema package must have tags as shown in Table 1 and Figure 1.
 
 |Tag|Example Value|Notes|
 |:-- |:--| :--|
