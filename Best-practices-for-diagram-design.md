@@ -4,10 +4,10 @@
 ***
 
 ## Required diagrams
-ISO19103 - Conceptual Schema Language have rules and recomendations for documentation of models, including [which diagrams that should be a part of the documentation](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Required-diagrams). 
+ISO19103 - Conceptual Schema Language have rules and recommendations for documentation of models, including [which diagrams that should be a part of the documentation](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Required-diagrams). 
 
 ## Designing class diagrams
-* Use of [coulors and fonts](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Colours-and-fonts) in UML diagrams. 
+* Use of [colours and fonts](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Colours-and-fonts) in UML diagrams. 
 
 * [Less is more](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Less-is-more) - few elements and few perspectives for one diagram
 

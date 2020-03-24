@@ -30,7 +30,7 @@
 
 **[Constraints](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Constraints)**
 * OCL: ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 10-11
-* Display: ref ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 14
+* Display: ref [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) page 14
 
 
 Profiles

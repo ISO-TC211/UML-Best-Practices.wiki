@@ -2,15 +2,15 @@
 ***
 
 ## Font size
-ISO19103 - Conceptual schema language - has one recomendation on font size in diagrams:
+ISO19103 - Conceptual schema language - has one recommendation on font size in diagrams:
 > **Recommendation 15:** For the diagrams, readability concerns should be taken into account. Font size should be no smaller than 8 points after diagram scale is taken into account (a 12 pt font at 90% is 12*0.9 = 10.8 pt). 
 
-This recomendation also relates to the best practice [Less is more](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Less-is-more). The diagrams should be of a size that allows them to be printed with the recomended font size. 
+This recommendation also relates to the best practice [Less is more](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Less-is-more). The diagrams should be of a size that allows them to be printed with the recommended font size. 
 
 The [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) have a convention to use
 > Arial as default model font.
 
-It is recomended to follow this rule for all models.
+It is recommended to follow this rule for all models.
 
 ## Colours
 Using different colours may be a way to communicate that some classes have been imported from other feature catalogues etc, but it is important to be aware that 
@@ -20,7 +20,7 @@ Also, figures in ISO standards (the documents) shall not have colours. But colou
 For example, for national specifications related to INSPIRE, one may use colours for INSPIRE classes. But always: 
 > When using colours in diagrams: Provide a key (legend) for the colours.
 
-ISO19160-1 - Addressing - Conceptual model - have reqirements and recomendations for documenting profiles of the standard. These may also be applied to other models (chapter 7.5.2):
+ISO19160-1 - Addressing - Conceptual model - have requirements and recommendations for documenting profiles of the standard. These may also be applied to other models (chapter 7.5.2):
 > To distinguish between base classes and profile-specific classes, it is recommended that a transparent background be used for (base) classes from the address model, and a shaded fill colour background for the profile-specific classes.
 
 ## Attributes

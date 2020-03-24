@@ -10,7 +10,7 @@ In short, EA serves as a [ActiveX](http://www.yourdictionary.com/activex#compute
 
 VBScript is a subset of Visual Basic [[Wikipedia](https://en.wikipedia.org/wiki/VBScript)]. JScript/JavaScript and Java are completely unrelated to each other [[Wikipedia](https://en.wikipedia.org/wiki/JavaScript)], but the syntax and naming conventions are similar. So depending on one's background, one may prefer one or the other language. For more information about VBScript and JScript, see [VBScript and JScript Users' Guides and Language References](https://msdn.microsoft.com/en-us/library/d1et7k7c%28v=vs.84%29.aspx).
 
-Through scripts in EA, the internals of EA models can be accessed. E.g. the author of an class can be changed, a list of the elements in a package can be retrieved or tagged values can be added to elements fulfulling certain criteria. All the objects, methods, operators, etc. available in JScript, VBScript and JavaScript are of course also available in scripts in EA. This includes e.g. array handling, regular expressions and file processing.
+Through scripts in EA, the internals of EA models can be accessed. E.g. the author of an class can be changed, a list of the elements in a package can be retrieved or tagged values can be added to elements fulfilling certain criteria. All the objects, methods, operators, etc. available in JScript, VBScript and JavaScript are of course also available in scripts in EA. This includes e.g. array handling, regular expressions and file processing.
 
 # Tips & tricks
 ## Script names

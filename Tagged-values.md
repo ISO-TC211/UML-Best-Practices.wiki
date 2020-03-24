@@ -24,7 +24,7 @@ Tagged values are defined as attributes for the stereotypes, for instance attrib
 |:----------|:-------------|:--------|
 |ApplicationSchema|version|The application schema version|
 |ApplicationSchema|description|Secondary descriptions and informative notes|
-|ApplicationSchema|catalogue-entry|The reference to a catalogue the the element is implemented from|
+|ApplicationSchema|catalogue-entry|The reference to a catalogue the element is implemented from|
 |ApplicationSchema|language|The primary language used for names and definitions in the application schema. Shall use a value taken from IETF RFC 5646.|
 |ApplicationSchema|designation|The name of the package in an alternative language to the primary language. Shall be formatted according to the pattern:"{Name}"@{language}. May be repeated for several languages|
 |FeatureType|designation|The name of the feature type or property type in an alternative language to the primary language. Shall be formatted according to the pattern:"{Name}"@{language}. May be repeated for several languages|

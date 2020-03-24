@@ -2,10 +2,10 @@
 
 ***
 
-Good definitions of model elements are important for human understanding of the models. In UML, definitions are written in the Notes field, and possibly also in tagged values. [ISO19103 - Conceptual Schema Language](#iso-19103) and [ISO19109 - Rules for Application Schemas](#iso-19109) have several rules and recomendations for definitions of packages, classes, attributes and roles. Basically, they all tell you that you should 
+Good definitions of model elements are important for human understanding of the models. In UML, definitions are written in the Notes field, and possibly also in tagged values. [ISO19103 - Conceptual Schema Language](#iso-19103) and [ISO19109 - Rules for Application Schemas](#iso-19109) have several rules and recommendations for definitions of packages, classes, attributes and roles. Basically, they all tell you that you should 
 > **write definitions for all model elements**
 
-## Rules and recomendations
+## Rules and recommendations
 ### ISO 19103
 **General**
 > **Requirement 3**: All normative class models shall contain definitions sufficient for understanding of all classes, attributes, associations, operations and appropriate data type definitions.

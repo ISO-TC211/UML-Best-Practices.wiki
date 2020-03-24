@@ -1,11 +1,11 @@
 [Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki)
 ***
-Several ISO/TC211 standards and technical specifications have relevant rules and recomendations for UML modelling. Some of the rules and recomendations are included in descriptions on this wiki, but anyone working with UML models for geographic information should know the main documents. 
+Several ISO/TC211 standards and technical specifications have relevant rules and recommendations for UML modelling. Some of the rules and recommendations are included in descriptions on this wiki, but anyone working with UML models for geographic information should know the main documents. 
 
 ## 19103 - Conceptual schema language
 ISO 19103:2015 provides rules and guidelines for the use of a conceptual schema language within the ISO geographic information standards. The chosen conceptual schema language is the Unified Modeling Language (UML).
 
-The standard contains a UML profile with requirements and recomendations for:
+The standard contains a UML profile with requirements and recommendations for:
 * General usage of UML
 * Classes
 * Attributes
@@ -16,11 +16,11 @@ The standard contains a UML profile with requirements and recomendations for:
 * Naming and namespaces
 * Packages
 * Notes
-* Constrainst
+* Constraint
 * Documentation of models
 
 ## 19109 - Rules for application schema
-ISO 19109:2015 defines rules and recomendations for creating and documenting application schemas, including principles for the definition of features. The focus is on:
+ISO 19109:2015 defines rules and recommendations for creating and documenting application schemas, including principles for the definition of features. The focus is on:
 conceptual modelling of features and their properties from a universe of discourse;
 * Definition of application schemas
 * Use of the conceptual schema language for application schemas

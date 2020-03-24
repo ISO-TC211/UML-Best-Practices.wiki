@@ -5,7 +5,7 @@
 * UML is a graphical language for object oriented modeling
 * UML is short for Unified Modeling Language.
 * UML is developed by the Object Management Group (www.omg.org)
-* UML version 2.4.1 is an internasjonal standard numbered ISO 19505:2012.
+* UML version 2.4.1 is an international standard numbered ISO 19505:2012.
 
 ## UML Diagrams
 The graphical language consists of diagrams with graphical model elements. In addition, a modeling tool will store textual definitions of model elements. If the graphic language is not enough, one may also enter keywords and restrictions in their own precise textual language.
@@ -31,8 +31,8 @@ In the diagram below, the package _Lineage information_ contains classes that ne
 
 ### Classes
 Classes are represented in diagrams as rectangles with areas for **name**, **attributes** and **operations**. In addition, areas for **constraints** and **tagged values** may also be shown. 
-* **Abstract classes** have their name written in _Italic_. Such classes can not be instanciated. 
-* Attributes are presented with **attribute name**, **data type** and **mulitplicity** - the number of possible occurences - in brackets
+* **Abstract classes** have their name written in _Italic_. Such classes can not be instantiated. 
+* Attributes are presented with **attribute name**, **data type** and **multiplicity** - the number of possible occurrences - in brackets
 * Multiplicity [0..1] means none or one, [0..*] means none to many, etc. No value means exactly one.
 
 ### Stereotypes
@@ -60,5 +60,5 @@ Notes are rectangles with one folded corner. They may be used for additional inf
 ## Model elements in object diagrams
 ![Instance diagram](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Instance%20example.png)
 
-* Objects are represented in diagrams as rectangleswith an area on top for **name:class name (underlined)**, and an area bellow with a list of **attribute=value**. 
+* Objects are represented in diagrams as rectangles with an area on top for **name:class name (underlined)**, and an area below with a list of **attribute=value**. 
 * **Links** between objects illustrate instances of **associations**. 

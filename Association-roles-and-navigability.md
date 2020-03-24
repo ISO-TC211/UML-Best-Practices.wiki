@@ -18,7 +18,7 @@ In implementations, associations will be similar to attributes. Therefore, it is
 In the figure above, an implementation of a Person class may have a reference to an implementation of a Car class, and this reference shall be called _property_. And vice versa - an implementation of a Car class shall have a reference to an implementation of a Person class, and the reference shall be called _owner_. But if we look at the association between Car and Wheel, we can see that the Car end have no name. So the Wheel does not know what to call its reference to a Car. 
 
 ### Multiplicity
-The multiplicity on an association end describes how many instances of one class that may or shall be referenced by the other. A Person may have none or many Cars (property), while a Car must have a Person (owner). A Commitee must have two or more Persons (members), and a Person can be part of none or many Commitees. And a Car must have three or more Wheels, while a Wheel can belong to none or one car. 
+The multiplicity on an association end describes how many instances of one class that may or shall be referenced by the other. A Person may have none or many Cars (property), while a Car must have a Person (owner). A Committee must have two or more Persons (members), and a Person can be part of none or many Committees. And a Car must have three or more Wheels, while a Wheel can belong to none or one car. 
 
 Setting the multiplicity is also important for implementation. 
 > **ISO 19136 Annex E states that multiplicity for all navigable end shall be set explicitly**

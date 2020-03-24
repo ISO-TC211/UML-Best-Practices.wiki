@@ -11,7 +11,7 @@ See also related wikis for [ISO/TC211 XMG](https://github.com/ISO-TC211/XML/wiki
 ***
 
 ## Best practices 
-* [Relevant requirements and recomendations](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Requirements-and-recomendations)
+* [Relevant requirements and recommendations](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Requirements-and-recomendations)
 * [Best practices for modelling](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-modelling)
 * [Best practices for designing class diagrams](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
 * [Best practices to help implementation](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-to-help-implementation)

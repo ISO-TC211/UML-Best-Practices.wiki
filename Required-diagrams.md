@@ -1,7 +1,7 @@
 [Back to diagram design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
 
 ***
-ISO19103 - Conceptual Schema Language have rules and recomendations for documentation of models, including which diagrams that should be part of the documentation. In addition, there are some other useful diagrams that should be included.
+ISO19103 - Conceptual Schema Language have rules and recommendations for documentation of models, including which diagrams that should be part of the documentation. In addition, there are some other useful diagrams that should be included.
 
 # Package diagrams
 ## Package dependency diagrams
@@ -25,7 +25,7 @@ Diagrams with focus on specific parts of the model and the major classifiers in 
 ![Example of perspective specific diagram for data quality result (From ISO19157:2013)](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Figure%208%20Data%20quality%20result.png)
 
 ## Code lists, enumerations and data types
-Specific diagrams with all code lists and enumeration or all data types in a package are also useful. These classifisers are often reused in different parts of a model, and it is much help in having them all collected in one diagram. 
+Specific diagrams with all code lists and enumeration or all data types in a package are also useful. These classifiers are often reused in different parts of a model, and it is much help in having them all collected in one diagram. 
 ![Example of code list diagram (From ISO19160-1:2015)](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Figure%206%20Core%20codelists%20in%20the%20address%20model.png)
 
 ## Context diagram for each classifier
@@ -41,7 +41,7 @@ Use case diagrams and sequence play an important role in the process of developi
 # Object diagrams
 Object diagrams with instances of classes play an important role in understanding and testing models. Examples of object diagrams in ISO/TC211 can be found in ISO19160-1. When developing a profile of ISO19160-1, object diagrams for a few sample addresses are mandatory.
 
-The figure bellow shows an object diagram for the INSPIRE Profile of ISO19160-1.
+The figure below shows an object diagram for the INSPIRE Profile of ISO19160-1.
 ![INSPIRE Address profile - object diagram](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/INSPIRE%20Profile%20-%20Instance%20Examples.png)
 
 
