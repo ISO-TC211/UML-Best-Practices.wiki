@@ -10,5 +10,5 @@ Select theme _Monochrome for printing_ from the dialog _Tools-Options-Diagram-Th
 ![](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ThemeMonochromeForPrinting.png)
 
 ### Remove frames:
-Unselect diagram frames from images, from the dialog _Tools-Options-Diagrams_. Also, set scale to 200% for best resolution in documents:
+Unselect diagram frames from images, from the dialog Start-Preferences-Diagrams_. Also, set scale to 200% for best resolution in documents:
 ![Diagram settings](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/DiagramExportSettings.png)
