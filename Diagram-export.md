@@ -6,9 +6,9 @@ Diagrams can be saved to images from the _Diagram_ menu in Enterprise Architect,
 
 By default, the diagrams have a shading and a frame with the diagram name as a label. To export clean diagrams without the shades, frame and label: 
 ### Remove shades:
-Select theme _Monochrome for printing_ from the dialog _Tools-Options-Diagram-Themes_:
+Select theme _Monochrome for printing_ from the dialog `Start-Preferences-Diagrams-Themes`:
 ![](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/ThemeMonochromeForPrinting.png)
 
 ### Remove frames:
-Unselect diagram frames from images, from the dialog Start-Preferences-Diagrams_. Also, set scale to 200% for best resolution in documents:
+Unselect diagram frames from images, from the dialog `Start-Preferences-Diagrams`. Also, set scale to 200% for best resolution in documents:
 ![Diagram settings](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/DiagramExportSettings.png)
