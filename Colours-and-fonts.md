@@ -10,6 +10,7 @@ This recommendation also relates to the best practice [Less is more](https://git
 ISO requires the font `Cambria` in the standard documents. This requirement also considers figures. Therefore, it is strongly recommended that you use that font in the UML model as well. Otherwise, ISO CS will change the font in the exported figures, which may lead to changes in the diagrams and possible deviations from the original UML model. 
 To set the default font in an EA project: Select `Start` - `Preferences` - `Appearance`:
 
+![Font settings](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Illustrations/Font.png)
 
 
 
