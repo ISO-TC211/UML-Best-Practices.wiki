@@ -1,16 +1,18 @@
 [Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki) [Diagram design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
 ***
 
-## Font size
+## Font type and size
 ISO19103 - Conceptual schema language - has one recommendation on font size in diagrams:
-> **Recommendation 15:** For the diagrams, readability concerns should be taken into account. Font size should be no smaller than 8 points after diagram scale is taken into account (a 12 pt font at 90% is 12*0.9 = 10.8 pt). 
+> **Recommendation 15:** For the diagrams, readability concerns should be taken into account. Font size should be no smaller than 8 points after the diagram scale is taken into account (a 12 pt font at 90% is 12*0.9 = 10.8 pt). 
 
 This recommendation also relates to the best practice [Less is more](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Less-is-more). The diagrams should be of a size that allows them to be printed with the recommended font size. 
 
-The [INSPIRE Repository tutorial](https://github.com/ISO-TC211/UML-Best-Practices/blob/master/Reference%20material/INSPIRE_UML_repository_tutorial.pdf) have a convention to use
-> Arial as default model font.
+ISO requires the font `Cambria` in the standard documents. This requirement also considers figures. Therefore, it is strongly recommended that you use that font in the UML model as well. Otherwise, ISO CS will change the font in the exported figures, which may lead to changes in the diagrams and possible deviations from the original UML model. 
+To set the default font in an EA project: Select `Start` - `Preferences` - `Appearance`:
 
-It is recommended to follow this rule for all models.
+
+
+
 
 ## Colours
 Using different colours may be a way to communicate that some classes have been imported from other feature catalogues etc, but it is important to be aware that 
