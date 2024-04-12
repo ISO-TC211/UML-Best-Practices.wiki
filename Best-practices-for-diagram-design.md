@@ -24,5 +24,5 @@ ISO19103 - Conceptual Schema Language have rules and recommendations for documen
 * [Illustrating constraints](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Constraints)
 
 ## Model documentation
-* [Exporting diagrams to image files] (https://github.com/ISO-TC211/UML-Best-Practices/wiki/Diagram-export)
+* [Exporting diagrams to image files](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Diagram-export)
 * [Automated documentation of models](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Documentation)
